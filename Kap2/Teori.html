@@ -33,14 +33,22 @@
     .definition {
       background-color: #ecfeff;
       border-left: 6px solid #0891b2;
-      padding: 1.2em 1.5em;
-      margin: 2em 0;
+     padding: 1em 1.5em 0.7em 1.5em;
+      margin: 0em 0;
       border-radius: 8px;
     }
 
     .definition h3::before {
       content: "📘 ";
     }
+
+    .definition h3 {
+  margin-top: 0;
+}
+
+.definition > :last-child {
+  margin-bottom: 0;
+}
 
     /* Eksempel */
     .example {
@@ -321,7 +329,7 @@
     transform: scale(1);
     transform-origin: top left;
   }
-}
+}}
   </style>
 </head>
 
@@ -414,6 +422,7 @@
         </div>
       </div>
 
+      <h2></h2>
       <p>Fra definisjonene av fart og akselerasjon kan man forklare at
          <ul>
       <li><strong>arealet under en fartsgraf gir strekning</strong></li>
@@ -430,7 +439,6 @@
         <p>Bestem akselerasjonen etter 10 sekunder, og bestem hvor langt han faller de første 10 sekundene.</p>
 
         <div class="solution">
-        Akselerasjonen er stigningstallet til grafen, som er ca.
         \[  a(10) = \frac{\Delta v}{\Delta t} \approx \frac{v(12) - v(8)}{12 - 8} = \frac{80 - 60}{4} = 5\text{,}0 \text{ m/s}^2 \]
         Strekningen er arealet under grafen, som med god tilnærming er en trekant med areal
         \[  s(10) \approx \frac{10 \text{ s} \cdot 70 \text{ m/s}}{2} = 350 \text{ m} \]

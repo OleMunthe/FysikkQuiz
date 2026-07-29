@@ -33,14 +33,22 @@
     .definition {
       background-color: #ecfeff;
       border-left: 6px solid #0891b2;
-      padding: 1.2em 1.5em;
-      margin: 2em 0;
+     padding: 1em 1.5em 0.7em 1.5em;
+      margin: 0em 0;
       border-radius: 8px;
     }
 
     .definition h3::before {
       content: "📘 ";
     }
+
+    .definition h3 {
+  margin-top: 0;
+}
+
+.definition > :last-child {
+  margin-bottom: 0;
+}
 
     /* Eksempel */
     .example {
@@ -321,7 +329,7 @@
     transform: scale(1);
     transform-origin: top left;
   }
-}
+}}
   </style>
 </head>
 
@@ -816,7 +824,7 @@ Vi kaller innstrålingstettheten fra sola på jorda \(E\), og radiusen til jorda
 </p>
 
 <p>
-Albedoen til jorda er \(\alpha\) og abropsjonsfaktoren er \(\epsilon\).
+Albedoen til jorda er \(\alpha\) og absorpsjonsfaktoren er \(\epsilon\).
 </p>
 
 <p>
@@ -837,7 +845,7 @@ så Stefan-Boltzmannslov gir at total innstrålingstetthet blir</p>
 \[  \sigma T^4 = \frac{(1-\alpha) \cdot E}{4} + \frac{\epsilon}{2} \cdot \sigma T^4   \]
 
 <p>Når vi løser likningen med hensyn på temperaturen får vi</p>
-\[  T = \left( \frac{(1  - \alpha)E}{4\sigma  + 2\sigma \epsilon} \right)^{\frac{1}{4}} \]
+\[  T = \left( \frac{(1  - \alpha)E}{4\sigma  - 2\sigma \epsilon} \right)^{\frac{1}{4}} \]
 </div>
 </div>
 
@@ -851,8 +859,6 @@ Fra uttrykket i eksempelet over ser vi at det som skaper global oppvarming er
 </div>
 
 
-<p>Hvis vi setter inn \(E = 1360 \) W/m\(^2\), \(\alpha\) = 0,30 og \(\epsilon\) = 0,77 i formelen over, så får vi en temperatur på \(15 \; ^\text{o} \text{C}\), som er den virkelige temperaturen på jorda.
-  Altså absorberer atmosfæren omtrent 77 % av varmestrålingen jorda sender ut ifølge drivhusmodellen som er brukt i eksempelet over. </p>
 
 </section>
 
