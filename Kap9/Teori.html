@@ -346,12 +346,16 @@
 
 <p>Du skal ha kompetanse om</p>
 <ul>
-  <li>fusjonsprosesser i stjerner</li>
+  <li>fusjonsprosesser i stjerner, f.eks. \( 4{}^{1}_1\text{H} \rightarrow {}^{4}_2\text{He} + 2e + 2\gamma\)</li>
+  <li>beregninger av energifrigjøring i fusjonsprosesser: \(E = \Delta m c^2 \)</li>
   <li>svarte legemer og Planck-kurver</li>
-  <li>Stefan-Boltzmanns lov \(P = \sigma T^4\)</li>
-  <li>Wiens forskyvningslov \(\lambda_{\text{topp}} = \frac{a}{T}\)</li>
-  <li>strålingen fra sola på jorda</li>
-  <li>drivhuseffekten</li>
+  <img src="sola.png" style="width: 30%;">
+  <li>Wiens forskyvningslov \( \lambda_{\text{topp}} = \frac{a}{T}  \)</li>
+  <li>Stefan-Boltzmanns lov   \( M = \sigma T^4  \)</li>
+  <li>strålingen fra sola på jorda:   \(  P_{\text{sola}} = \sigma T^4 \cdot 4\pi R^2\) og \(I_{\text{sola}} = \frac{P}{4\pi d^2}  \) </li>
+  <li>temperaturberegning av jordkloden: \(  \sigma T^4 = \frac{I_{\text{sola}} \cdot \pi r^2}{4\pi r^2} \)</li>
+  <li>drivhuseffekten og enkle klimamodeller \(  \sigma T^4 = \frac{(1-\alpha) \cdot I}{4} + \frac{\epsilon}{2} \cdot \sigma T^4   \)</li>
+  <img src="Drivhus.png" style="width: 42%;">
 </ul>
 
 <section>
@@ -391,9 +395,7 @@ men dette er litt utenfor kompetansemålene i Fysikk 1.
 <div class="example">
 <h3>Eksempel</h3>
 
-<p>Massen til \({}^{1}_1\text{H}\) er \(1\text{,}67 \cdot 10^{-27}\) kg</p>
-<p>Massen til \({}^{4}_2\text{He}\) er \(6\text{,}64 \cdot 10^{-27}\) kg</p>
-<p>Massen til et elektron er \(9\text{,}11 \cdot 10^{-31} \) kg</p>
+<p>Massen til \({}^{1}_1\text{H}\) er \(1\text{,}67 \cdot 10^{-27}\) kg, massen til \({}^{4}_2\text{He}\) er \(6\text{,}64 \cdot 10^{-27}\) kg og massen til et elektron er \(9\text{,}11 \cdot 10^{-31} \) kg</p>
 
 <p>Beregn energien som frigjøres i reaksjonen
 \(
@@ -573,7 +575,7 @@ og sender ut stråling som bare avhenger av temperaturen. Strålingen fra et sva
 <p>
 <strong>Stefan-Boltzmanns lov: </strong>Effekten per kvadratmeter fra et svart legeme er
 \(
-P = \sigma T^4
+M = \sigma T^4
 \)
 hvor \(\sigma = 5\text{,}67 \cdot 10^{-8} \text{W/m}^2\text{K}^4\) er en konstant. Arealet under Planck-kurven gir også denne effekten. 
 </p>
@@ -586,6 +588,7 @@ hvor \(\sigma = 5\text{,}67 \cdot 10^{-8} \text{W/m}^2\text{K}^4\) er en konstan
 <li>kaldere legemer har lavere topp, som er lengre mot høyre</li>
 </ul>
 
+<h2></h2>
 <p>Figuren nedenfor viser Planck-kurven til sola sammen med Planck-kurven til stjernen Betelgeuse.</p>
 
 <img src="SolBetel.png" style="width: 50%;">
@@ -595,10 +598,7 @@ hvor \(\sigma = 5\text{,}67 \cdot 10^{-8} \text{W/m}^2\text{K}^4\) er en konstan
 <h3>Eksempel</h3>
 
 <p>
-Betelgeuse har overflatetemperatur på ca. 3800 K og radius på ca. \(5\text{,}0 \cdot 10^{11}\) m. 
-</p>
-
-<p>
+Betelgeuse har overflatetemperatur på ca. 3800 K og radius på ca. \(5\text{,}0 \cdot 10^{11}\) m. <br>
 Sola har overflatetemperatur på ca. 5770 K og radius på ca. \(7\text{,}0 \cdot 10^{8}\) m. 
 </p>
 
@@ -632,11 +632,11 @@ Betelgeuse sender mest ut lys med lengre bølgelengde, og ser derfor mer rød/or
 <img src="Farger.png" style="width: 67%;">
 For å sammenligne den utstrålte effekten bruker vi Stafan-Boltzmanns lov og formelen for arealet av en kuleflate:
 \[
-P = \sigma T^4  \;\;\; \text{ og } \;\;\;  A_{\text{overflate}} = 4\pi r^2
+M = \sigma T^4  \;\;\; \text{ og } \;\;\;  A_{\text{overflate}} = 4\pi r^2
 \]
 Dette gir at forholdet mellom utstrålt effekt blir
 \[
-\frac{\sigma T_B^4 \cdot  4\pi r_{B}^2}{\sigma T_s^4 \cdot 4\pi r_{s}^2}
+\frac{P_B}{P_s} = \frac{\sigma T_B^4 \cdot  4\pi r_{B}^2}{\sigma T_s^4 \cdot 4\pi r_{s}^2}
 =
 \frac{T_B^4 \cdot r_B^2}{T_S^4 \cdot r_S^2}
 =
@@ -684,13 +684,13 @@ Bestem innstrålingstettheten fra sola på jorda.
 <p>
 Totalt utstrålt effekt er
 </p>
-\[  P \cdot A = \sigma \cdot T^4 \cdot 4\pi \cdot r_{\text{sol}}^2 = 5\text{,}67 \cdot 10^{-8} \cdot 5770^4 \cdot 4\pi \cdot \left( 7\text{,}0 \cdot 10^{8} \right)^2 = 3\text{,}8027 \cdot 10^{26} \text{ W} \]
+\[  P = M \cdot A = \sigma \cdot T^4 \cdot 4\pi \cdot r_{\text{sol}}^2 = 5\text{,}67 \cdot 10^{-8} \cdot 5770^4 \cdot 4\pi \cdot \left( 7\text{,}0 \cdot 10^{8} \right)^2 = 3\text{,}8027 \cdot 10^{26} \text{ W} \]
 <img src="soljord2.png" style="width: 75%;">
 
 <p>
-Strålingstettheten ved jorda blir
+Innstrålingstettheten ved jorda blir
 </p>
-\[  \frac{P_{\text{sola}}}{4\pi \cdot d^2} = \frac{3\text{,}8027 \cdot 10^{26} \text{ W}}{4\pi \cdot (1\text{,}49 \cdot 10^{11} \text{ m})^2 } = 1360 \text{ W/m}^2  \]
+\[  I = \frac{P_{\text{sola}}}{4\pi \cdot d^2} = \frac{3\text{,}8027 \cdot 10^{26} \text{ W}}{4\pi \cdot (1\text{,}49 \cdot 10^{11} \text{ m})^2 } = 1360 \text{ W/m}^2  \]
 </div>
 </div>
 
@@ -718,11 +718,11 @@ Total stråling som treffer jorda blir:
 </p>
 \[  P = 1360 \cdot \pi r^2 = 1360 \cdot \pi \cdot (6\text{,}37 \cdot 10^{6})^2 =  1\text{,}7342 \cdot 10^{17} \text{ W} \]
 Denne strålingen skal varme opp hele jorda, så vi må dele på overflatearealet av jorda:
-\[  \frac{1\text{,}7342 \cdot 10^{17}}{4\pi \cdot (6\text{,}37 \cdot 10^{6})^2} = 340 \text{ W/m}^2 \]
+\[  M = \frac{1\text{,}7342 \cdot 10^{17}}{4\pi \cdot (6\text{,}37 \cdot 10^{6})^2} = 340 \text{ W/m}^2 \]
 <p>
 Stefan-Boltzmanns lov gir overflatetemperaturen:
 </p>
-\[  P = \sigma T^4 \;\;\; \Rightarrow \;\;\; T = \left(  \frac{340}{5\text{,}67 \cdot 10^{-8}} \right)^{\frac{1}{4}} = 267 \text{ K} \approx - 6\text{,}0 ^\text{o}\text{C}\]
+\[  M = \sigma T^4 \;\;\; \Rightarrow \;\;\; T = \left(  \frac{340}{5\text{,}67 \cdot 10^{-8}} \right)^{\frac{1}{4}} = 267 \text{ K} \approx - 6\text{,}0 ^\text{o}\text{C}\]
 </div>
 </div>
 
@@ -754,7 +754,7 @@ Stefan-Boltzmanns lov gir overflatetemperaturen:
 vei ut i verdensrommet, og sender ca. halvparten av det de absorberer tilbake til jorda.
 </p>
 
-<p>Illustrasjonen nendenfor viser strålingen fra sola øverst i atmosfæren (øverste graf) og strålingen vi mottar ved bakken (nederste graf).
+<p>Illustrasjonen nedenfor viser strålingen fra sola øverst i atmosfæren (øverste graf) og strålingen vi mottar ved bakken (nederste graf).
   Den nederste grafen er jevnt over lavere fordi noe av strålingen reflekteres. "Duppene" i den nederste grafen oppstår fordi drivhusgasser i atmosfæren absorberer visse bølgelengder.
 </p>
 <img src="abs.png" style="width: 60%;">
@@ -820,7 +820,7 @@ som den brøkdelen av lyset som blir reflektert. En albedo på \(\alpha\) = 0,30
 <h3>Eksempel</h3>
 
 <p>
-Vi kaller innstrålingstettheten fra sola på jorda \(E\), og radiusen til jorda \(r\). 
+Vi kaller innstrålingstettheten fra sola på jorda \(I\), og radiusen til jorda \(r\). 
 </p>
 
 <p>
@@ -835,28 +835,20 @@ Bestem et uttrykk for temperaturen til jorda.
 <p>
 Den totale effekten jorda mottar fra sola er
 </p>
-\[  P = (1-\alpha) \cdot E \cdot \pi r^2 \]
+\[  P = (1-\alpha) \cdot I \cdot \pi r^2 \]
 
 <p>Effekten per kvadratmeter, i gjennomsnitt på hele overflaten blir </p>
-\[  \frac{P}{4\pi r^2} = \frac{(1-\alpha)\cdot E \cdot \pi r^2}{4\pi r^2} = \frac{(1-\alpha) \cdot E}{4} \]
+\[  M = \frac{P}{4\pi r^2} = \frac{(1-\alpha)\cdot I \cdot \pi r^2}{4\pi r^2} = \frac{(1-\alpha) \cdot I}{4} \]
 
-<p>I tillegg mottar får jorda stråling fra seg selv på grunn at drivhuseffekten; Halvparten av varmestrålingen som sendes ut sendes tilbake til bakken,
+<p>I tillegg mottar får jorda stråling fra seg selv på grunn at drivhuseffekten; Halvparten av varmestrålingen som absorberes av drivhusgasser sendes tilbake til bakken,
 så Stefan-Boltzmannslov gir at total innstrålingstetthet blir</p>
-\[  \sigma T^4 = \frac{(1-\alpha) \cdot E}{4} + \frac{\epsilon}{2} \cdot \sigma T^4   \]
+\[  \sigma T^4 = \frac{(1-\alpha) \cdot I}{4} + \frac{\epsilon}{2} \cdot \sigma T^4   \]
 
 <p>Når vi løser likningen med hensyn på temperaturen får vi</p>
-\[  T = \left( \frac{(1  - \alpha)E}{4\sigma  - 2\sigma \epsilon} \right)^{\frac{1}{4}} \]
+\[  T = \left( \frac{(1  - \alpha)I}{4\sigma  - 2\sigma \epsilon} \right)^{\frac{1}{4}} \]
 </div>
 </div>
 
-<div class="note">
-<strong>Merk:</strong>  <br>
-Fra uttrykket i eksempelet over ser vi at det som skaper global oppvarming er
-  <ul>
-    <li>høyere \(\epsilon\) (mer klimagasser)</li>
-  <li>lavere \(\alpha\) (f.eks. mindre snø og mer asfalt istedenfor skog)</li>
-</ul>
-</div>
 
 
 

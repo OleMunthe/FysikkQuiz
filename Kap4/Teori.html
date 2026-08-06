@@ -345,9 +345,16 @@
 
   <p>Du skal ha kompetanse om</p>
   <ul>
-    <li>arbeid \(W = F \cdot s\)</li>
-    <li>effekt \(P = \frac{\text{Energi}}{\text{Tid}}\)</li>
-    <li>bevaringsloven for mekanisk energi \(E_0 = E + W\)</li>
+    <li>arbeid</li>
+    $$ W = F \cdot s \cdot \cos \alpha $$
+    <li>bevaringsloven for mekanisk energi</li>
+    $$ \frac{1}{2} mv_0^2 + mgh_0 = \frac{1}{2}mv^2 + mgh $$
+    <li>arbeid fra friksjon og luftmotstand</li>
+    $$ \frac{1}{2} mv_0^2 + mgh_0 = \frac{1}{2}mv^2 + mgh + W $$
+    <li>effekt</li>
+    $$ P = \frac{E}{t} \;\;\;\text{eller}\;\;\; P = \frac{W}{t}  $$
+    <li>virkningsgrad</li>
+    $$  E_{\text{nyttig}} = \eta \cdot E_{\text{brukt}}  $$
   </ul>
 
   <section>
@@ -363,6 +370,19 @@
       hvor \(\alpha\) er vinkelen mellom kraften \(F\) som virker på et legeme og
       strekningen \(s\) legemet beveger seg.
     </p>
+
+    <p><strong>Kinetisk energi:</strong> Arbeidet summen av kreftene gjør på et legeme er definert som endringen av kinetisk energi \(\Delta E_k\),
+    hvor vi med Newtons 2. lov \(F = ma\) og den tidløse bevegelseslikningen \(v^2 - v_0^2 = 2as\) da kan vise at</p>
+
+    \[ 
+        \Delta E_k = W = F \cdot s = mas = \frac{1}{2} mv^2 - \frac{1}{2}mv_0^2
+    \]
+    Altså er kineitsk energi definert som
+    \[
+      E_k = \frac{1}{2} mv^2
+    \]
+    og sammenhengen mellom arbeid og kinetisk energi er
+    \(  W_{\Sigma F} = \Delta E_k  \).
 
     <div class="example">
       <h3>Eksempel</h3>
@@ -386,11 +406,26 @@
 
     <div class="note">
       <p><strong>Merk:</strong>
-        Med <em>arbeid</em> i fysikken mener vi energien vi tilfører et legeme. <br><br>
         \(\cos(\alpha)\)-faktoren i definisjonen gjør at det bare er den delen av
         kraften som er parallell med bevegelsesretningen som gjør arbeid.
         Det er bare denne delen som kan gi legemet en fartsendring.
       </p>
+    </div>
+
+    <div class="example">
+      <h3>Eksempel</h3>
+
+      <p>Vi ser videre på eksempelet med kassa over. Friksjonskraften gjør et arbeid på 200 J.</p>
+
+      <p>Hvor stor fart får kassa?</p>
+
+      <div class="solution">
+        \[
+        W_{\Sigma F} =   226 \text{ J} - 200 \text{ J} = 26 \text{ J} 
+        \]
+        Denne energien gir boksen kinetisk energi:
+        \[  \frac{1}{2} mv^2 = W_{\Sigma F} \;\;\; \rightarrow \;\; v = \sqrt{\frac{2W_{\Sigma F}}{m}} = \sqrt{\frac{2 \cdot 26}{10}} = 2\text{,}3 \text{ m/s} \]
+      </div>
     </div>
 
     <div class="example">
@@ -419,33 +454,19 @@
   <section>
     <h2>Mekanisk energi</h2>
 
-    <p><strong>Kinetisk energi:</strong> Arbeidet summen av kreftene gjør på et legeme er definert som endringen av kinetisk energi \(\Delta E_k\),
-    hvor vi med Newtons 2. lov \(F = ma\) og den tidløse bevegelseslikningen \(v^2 - v_0^2 = 2as\) da kan vise at</p>
-
-    \[ 
-        \Delta E_k = W = F \cdot s = mas = \frac{1}{2} mv^2 - \frac{1}{2}mv_0^2
-    \]
-    Altså er kineitsk energi definert som
-    \[
-      E_k = \frac{1}{2} mv^2
-    \]
-
-
-    <p><strong>Potensiell energi</strong> er arbeidet tyngdekraften kan gjøre:</p>
-
-    \[
+    <p><strong>Potensiell energi</strong> er arbeidet tyngdekraften kan gjøre:
+    \(
       E_p = W = F \cdot s = G \cdot h = mgh
-    \]
+    \)</p>
 
     <figure>
-      <img src="Ep.png" alt="Potensiell energi" style="width: 42%;">
+      <img src="Ep.png" alt="Potensiell energi" style="width: 30%;">
     </figure>
 
-    <p><strong>Mekanisk energi</strong> er summen av kinetisk og potensiell energi:</p>
-
-    \[
+    <p><strong>Mekanisk energi</strong> er summen av kinetisk og potensiell energi:
+    \(
       E_{\text{mek.}} = \frac{1}{2} mv^2 + mgh
-    \]
+    \)</p>
 
     <p><strong>Bevaring av mekanisk energi:</strong> Når ikke det virker friksjon eller luftmotstand er den mekaniske energien bevart:</p>
 
@@ -457,13 +478,8 @@
       <div class="solution">
         Farten kan vi finne med bevaring av mekanisk energi:
         \[ 
-        \begin{align}
-         \frac{1}{2} mv_0^2 + mgh_0 &= \frac{1}{2} mv^2 + mgh \\
-          \frac{1}{2} v_0^2 + gh_0 &= \frac{1}{2} v^2 + gh \\
-          \frac{1}{2} \cdot 0^2 + 10 \cdot 5 &= \frac{1}{2} v^2 + 10\cdot 0\\
-          \sqrt{100} &= v \\
-          v &= 10 \text{ m/s}
-        \end{align}
+         \frac{1}{2} mv_0^2 + mgh_0 = \frac{1}{2} mv^2 + mgh \;\;\rightarrow\;\;
+          v = \sqrt{2gh_0} = \sqrt{2 \cdot 10 \cdot 5} = 10 \text{ m/s}
         \]
         Den mekaniske energien sier ingenting om tiden, så for å bestemme tiden må vi bruke en av bevegelseslikningene, f.eks.
         \[  v = v_0 + at \;\;\; \rightarrow \;\;\; t = \frac{v - v_0}{a} = \frac{10 - 0}{10} = 1\text{,}0 \text{ s} \]
@@ -591,18 +607,13 @@
     <div class="example">
       <h3>Eksempel</h3>
 
-      <p>Menneskekroppen har en <em>virkningsgrad</em> på omtrent 20 %.</p>
-      <p>Hvor mye energi bruker John i eksempelet ovenfor?</p>
+      <p>Hvor mye energi bruker John i eksempelet ovenfor hvis <em>virkningsgraden</em> hans er 20 % ?</p>
 
       <div class="solution">
         \[
         E_{\text{effektiv}}
         =
-        0\text{,}20 \cdot E_{\text{brukt}}
-        \]
-
-        \[
-        E_{\text{brukt}}
+        0\text{,}20 \cdot E_{\text{brukt}} \;\;\rightarrow \;\;E_{\text{brukt}}
         =
         \frac{105 \cdot 10}{0\text{,}20}
         =

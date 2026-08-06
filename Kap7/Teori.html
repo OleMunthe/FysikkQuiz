@@ -346,10 +346,16 @@
 
 <p>Du skal ha kompetanse om</p>
 <ul>
-  <li>definisjonen av elektrisk spenning \(U = \frac{W}{q}\)</li>
+  <li>elektrisk spenning \(U = \frac{W}{q}\)</li>
+  <li>elektrisk strøm \(I = \frac{q}{t} \)</li>
   <li>Ohms lov \(U = RI\)</li>
-  <li>Kirchhoffs 1. og 2. lov</li>
-  <li>effektomsetning i elektriske kretser</li>
+  <li>kobling av enkle elektriske kretser:</li>
+  <img src="serieparallell.png" style="width: 42%;">
+  <li>Kirchhoffs 1. lov \( I_{\text{total}} = I_1 + I_2 + I_3 \,+ ... \)</li>
+  <li>Kirchhoffs 2. lov \(  U_{\text{kilde}} = U_1 + U_2 + U_3 \,+ ... \)</li>
+  <li>beregning av totalresistans i serie- og parallellkoblinger:</li> 
+  \[ R_{\text{total}} = R_1 + R_2 + R_3 + ... \;\;\text{ og }\;\;R_{\text{total}} = \left( \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + ... \right)^{-1}\]
+  <li>effektomsetning i elektriske kretser: \( P = U \cdot I \)</li>
 </ul>
 
 <section>
@@ -379,7 +385,7 @@ Elektroner har masse \(9\text{,}11 \cdot 10^{31} \text{ kg}\) og ladning \(1\tex
 <p>
 Et elektron akselereres fra ro av en spenning \(U = 1000 \text{ V}\).
 </p>
-
+<img src="elektronkanon.png" style="width: 30%;">
 <p>
 Bestem hvor stor fart elektronet får.
 </p>
@@ -396,8 +402,15 @@ v &= \sqrt{\frac{2qU}{m}} = \sqrt{\frac{2 \cdot 1\text{,}60 \cdot 10^{-19} \cdot
 \end{align}
 \]
 </div>
-
 </div>
+
+<div class="note">
+<strong>Merk:</strong>  For at beregningene i eksempelet over skal gjelde, må elektronet akselereres i et vakuumkammer.
+I elektriske ledninger, som er det vi jobber mest med i Fysikk 1, får elektronene mye lavere fart.<br><br>
+
+I elektriske kretser blir mye av arbeidet brukt til å f.eks. skape lys og varme i lyspærer, istdenfor at elektronene får en veldig stor fart.
+</div>
+
 </section>
 
 
@@ -432,7 +445,7 @@ Strøm måles i ampere (A), som er det samme som coulomb (C) per sekund (s).
 <strong>Ohms lov</strong>: \(U = R\cdot I\), hvor \(U\) er spenning, \(R\) resistans (motstand) og \(I\) strømstyrke.
 </p>
 
-<img src="URI.png" style="width: 67%;">
+<img src="URI.png" style="width: 52%;">
 
 <div class="example">
 <h3>Eksempel</h3>
@@ -481,7 +494,7 @@ Dette betyr at motstanden bruker 24 joule per sekund.
 </div>
 </div>
 
-
+<h2></h2>
 <p><strong>Serie- og parallellkobling</strong>: Figurene under 👇 viser en serie- og en parallellkobling. </p>
 
 <img src="serieparallell.png" style="width: 42%;">
@@ -559,23 +572,13 @@ som gir effekten
 
 <section>
 <h2>Kobling av elektriske kretser</h2>
-Når vi kobler kretser på LAB'en bruker vi 
- <ul>
-  <li>batteri (eller spenningskilde, som fungerer som et batteri)</li>
-  <li>ledninger</li>
-  <li>motstander (f.eks. lyspærer)</li>
-  <li>amperemeter (for å måle strøm)</li>
-  <li>voltmeter (for å måle spenning)</li>
-</ul>
-Typiske LAB-oppgaver knyttet til elektrisitet kan være å koble sammen en krets, beregne strøm og spenning, og sammenligne beregningene med målinger.
 
-<div class="note">
-<strong>Merk:</strong> Strømstyrken måles med et \(\textit{amperemeter}\). Dette "teller" elektroner, og kobles derfor i serie der vi vil måle strømmen.
+Strømstyrken måles med et <em>amperemeter</em>. Amperemeteret "teller" elektroner, og kobles derfor i serie der vi vil måle strømmen.
 Motstanden i amperemeteret er (tilnærmet) null. <br><br>
 
-Spenningsfall måles med et \(\textit{voltmeter}\). Dette måler energitapet per ladning over en motstand, og det kobles i parallell over/rundt motstanden. Motstanden i voltmeteret er (tilnærmet) uendelig stor,
+Spenningsfall måles med et <em>voltmeter</em>. Voltmeteret måler energitapet per ladning over en motstand, og det kobles i parallell over/rundt motstanden. Motstanden i voltmeteret er (tilnærmet) uendelig stor,
 slik at ikke det går noe strøm gjennom voltmeteret.
-</div>
+
 
 <div class="example">
 <h3>Eksempel</h3>

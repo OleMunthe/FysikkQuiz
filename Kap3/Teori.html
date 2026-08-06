@@ -657,7 +657,9 @@
 
 <p>Siden luftmotstanden gjør at akselerasjonen ikke er konstant, må vi ofte programmere når vi regner med luftmotstand. Nedenfor er standardkoden vi bruker til dette.</p>
 
-<pre class="codebox"><code>s, v, t = ..., ..., ... # Legg inn startverdier for strekning, fart og tid
+<pre class="codebox"><code>from pylab import * # Importerer muligheten til å lage graf
+
+s, v, t = ..., ..., ... # Legg inn startverdier for strekning, fart og tid
 dt = 0.001
 
 while ...: # Legg inn betingelse for hvor lenge koden skal kjøres
@@ -665,8 +667,12 @@ while ...: # Legg inn betingelse for hvor lenge koden skal kjøres
     v = v + a*dt
     s = s + v*dt
     t = t + dt
+    x.append(t) # Legger t-verdien inn i x-lista
+    y.append(s) # Legger s-verdien inn i y-lista
 
-print(t, s, v, a)</code></pre>
+print(t, s, v, a) # Skriver ut verdiene t, s, v og a
+plot(x, y) # Tegner graf
+</code></pre>
 
 
 
@@ -698,23 +704,9 @@ print(t, s, v, a)</code></pre>
       </div>
     </div>
 
-    Hvis vi vil teste modellen i eksempelet over kan vi legge inn luftmotstanden i en programkode og se om resultatet stemmer med grafen:
+    <h2></h2>
+    Hvis vi vil teste modellen i eksempelet over kan vi legge inn luftmotstanden i en programkode og se om resultatet stemmer med grafen i oppgaveteksten:
     
-    <pre class="codebox"><code>h, v, t = 1.75, 0, 0 # Startverdier for strekning, fart og tid
-dt = 0.001
-
-while h > 0: # Så lenge muffinsformen er i lufta
-    a = -9.81 - 0.39*v/0.100 # Akselerasjonen, fra Newtons 2. lov
-    v = v + a*dt
-    h = h + v*dt
-    t = t + dt
-
-print(t, h, v, a)</code></pre>
-
-Programmet skriver ut at muffinsformen bruker 0,95 sekunder, noe som stemmer ganske bra, men er litt lang tid; 
-For å forbedre modellen kan vi tilpasse \(k\)-verdien slik at tiden blir 0,87 sekunder, som ser ut til å stemme med grafen.<br><br>
-
-Vi kan også lage et program som lager en graf:
 <pre class="codebox"><code>from pylab import * # Importerer muligheten til å lage graf
 
 h, v, t = 1.75, 0, 0 # Startverdier for strekning, fart og tid
@@ -728,9 +720,12 @@ while h > 0: # Så lenge muffinsformen er i lufta
     t = t + dt
     x.append(t) # Legger t-verdien inn i x-lista
     y.append(h) # Legger h-verdien inn i y-lista
-
+print(t, h, v, a)
 xlabel('Tid (s)'); ylabel('Høyde (m)')
-plot(x, y) # Plotter tid på x-aksen og høyden på y-aksen</code></pre>
+plot(x, y, 'r.') # Plotter tid på x-aksen og høyden på y-aksen</code></pre>
+
+Grafen programmet skriver ut (nedenfor) stemmer ganske bra med grafen i oppgaveteksten, og programmet skriver ut at muffinsformen bruker 0,95 sekunder, noe som stemmer ganske bra, men er litt lang tid; 
+For å forbedre modellen kan vi tilpasse \(k\)-verdien slik at tiden blir 0,87 sekunder, som ser ut til å stemme bedre med grafen i oppgaveteksten.
 
  <img src="Muffinsgraf.png" alt=" " style="width: 50%;">
 

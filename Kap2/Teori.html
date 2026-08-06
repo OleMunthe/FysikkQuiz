@@ -346,8 +346,11 @@
     <p>Du skal ha kompetanse om</p>
     <ul>
       <li>sammenhengen mellom strekning, fart og akselerasjon</li>
+      $$ v = \frac{\Delta s}{\Delta t} \;\;\;\; \text{ og } \;\;\;\; a = \frac{\Delta v}{\Delta t} $$
       <li>bevegelsesligningene for rettlinjet bevegelse med konstant akselerasjon</li>
-      <li>programmering for bevegelse med ikke-konstant akselerasjon</li>
+      $$  s = s_0 + v_0 t + \frac{1}{2} at^2 \;\;\;,\;\;\; v = v_0 + at \;\;\; \text{ og } \;\;\; v^2 - v_0^2 = 2as $$
+      <li>numeriske beregninger (programmering) for bevegelse med ikke-konstant akselerasjon</li>
+      $$  a = \,... \;\;\;,\;\;\; v \rightarrow v + a \cdot dt \;\;\;\; \text{og} \;\;\; s \rightarrow s + v \cdot dt $$
     </ul>
 
     <section>
@@ -604,6 +607,8 @@ print(t, v)</code></pre>
           akselerasjon. Linjene med kommentarer på må tilpasses til oppgaven du gjør.
       </div>
   
+    
+  <h2></h2>
     Vi kan også lage et program som lager en graf:
 <pre class="codebox"><code>from pylab import* # Importerer muligheten til å lage graf
 

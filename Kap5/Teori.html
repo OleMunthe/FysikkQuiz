@@ -345,9 +345,16 @@
 
   <p>Du skal ha kompetanse om</p>
   <ul>
-    <li>bevaringsloven for bevegelsesmengde \(p_{\text{før}} = p_{\text{etter}}\)</li>
-    <li>elastiske og uelastiske støt</li>
+    <li>bevaringsloven for bevegelsesmengde</li>
+    $$  mv_0 + Mu_0 = mv + Mu $$
+    <li>elastiske støt</li>
+    $$  mv_0 + Mu_0 = mv + Mu \;\;\text{ og }\;\; E_{k0} = E_k $$
+    <li>uelstiske støt</li> 
+    $$  mv_0 + Mu_0 = mv + Mu \;\;\text{ og }\;\; E_{k0} > E_k $$
+    <li>fullstendig uelastiske støt</li>
+    $$ mv_0 + Mu_0 = \left( m + M \right)v $$
     <li>sammenhengen mellom krefter og bevegelsesmengde</li>
+    $$ F = ma \text{ og } F = -F^* \;\;\rightarrow \; m \cdot \frac{v - v_0}{\Delta t} = -M \cdot \frac{u - u_0}{\Delta t} $$
   </ul>
 
   <section>
@@ -362,7 +369,7 @@
     <p>I et sammenstøt er bevegelsesmengden til systemet bevart:</p>
 
     \[
-      M \cdot V_0 + m \cdot v_0 = M \cdot V + m \cdot v
+      m \cdot v_0 + M \cdot u_0 = m \cdot v + M \cdot u
     \]
 
     <div class="example">
@@ -379,7 +386,7 @@
 
         \[
         \begin{aligned}
-          M \cdot V_0 + m \cdot v_0 &= M \cdot V + m \cdot v \\
+          M \cdot u_0 + m \cdot v_0 = M \cdot u + m \cdot v \\
           20 \cdot 3\text{,}0 + 10 \cdot (-2,0) &= 20 \cdot 1\text{,}0 + 10 \cdot v \\
           40 &= 20 + 10v \\
           20 &= 10v \\
@@ -395,9 +402,12 @@
       </p>
     </div>
 
+
+    <h2></h2>
     <p>
       <strong>Fullstendig uelastisk støt</strong>: Legemene som kolliderer henger sammen.
     </p>
+     $$ mv_0 + Mu_0 = mv + Mu \;\; \rightarrow \;\; mv_0 + Mu_0 = \left( m + M \right)v $$
 
     <div class="example">
       <h3>Eksempel</h3>
@@ -416,9 +426,8 @@
 
         \[
         \begin{aligned}
-          M \cdot V_0 + m \cdot v_0 &= M \cdot V + m \cdot v \\
-          M \cdot V_0 + m \cdot v_0 &= (M+m)v_{\text{felles}} \\
-          20 \cdot 3,0 + 10 \cdot (-2,0) &= 30v_{\text{felles}} \\
+          mv_0 + Mu_0 = \left( m + M \right)v \\
+          10 \cdot (-2,0) + 20 \cdot 3,0 &= 30v_{\text{felles}} \\
           40 &= 30v_{\text{felles}} \\
           v_{\text{felles}} &= \frac{40}{30}
           =
@@ -452,8 +461,8 @@
           -
           \frac{1}{2}\cdot 20 \cdot 3^2
           -
-          \frac{1}{2}\cdot 10 \cdot 2^2 \\
-          &=
+          \frac{1}{2}\cdot 10 \cdot 2^2
+          =
           -83 \text{ J}
         \end{aligned}
         \]
@@ -463,16 +472,13 @@
     </div>
 
 
+
+    <h2></h2>
     <p>
       <strong>Elastisk støt</strong>: Kinetisk energi er bevart, slik at
     </p>
     \[
-      M \cdot V_0 + m \cdot v_0
-      =
-      M \cdot V + m \cdot v  \;\;\; \text{og} \;\;\;
-      \frac{1}{2}MV_0^2 + \frac{1}{2}mv_0^2
-      =
-      \frac{1}{2}MV^2 + \frac{1}{2}mv^2
+      mv_0 + Mu_0 = mv + Mu \;\;\text{ og }\;\; \frac{1}2{}mv_0^2 + \frac{1}2{}Mu_0^2 = \frac{1}2{}mv^2 + \frac{1}2{}Mu^2
     \]
 
     <div class="example">
@@ -491,12 +497,12 @@
         \begin{aligned}
           20 \cdot 3\text{,}0 - 10 \cdot 2\text{,}0
           &=
-          20V + 10v \\
+          20u + 10v \\
           \frac{1}{2}20 \cdot 3\text{,}0^2
           +
           \frac{1}{2}10 \cdot 2\text{,}0^2
           &=
-          \frac{1}{2}20V^2
+          \frac{1}{2}20u^2
           +
           \frac{1}{2}10v^2
         \end{aligned}
@@ -505,9 +511,9 @@
         <p>Løsningene av ligningssettet er</p>
 
         \[
-          V = 3\text{,}0 \text{ og } v = -2\text{,}0
+          u = 3\text{,}0 \text{ og } v = -2\text{,}0
           \;\;\text{eller}\;\;
-          V = -0\text{,}33 \text{ og } v = 4\text{,}7
+          u = -0\text{,}33 \text{ og } v = 4\text{,}7
         \]
 
         <p>
@@ -554,7 +560,7 @@
     </p>
 
     \[
-      M \cdot \frac{V - V_0}{t}
+      M \cdot \frac{u - u_0}{t}
       =
       -m \cdot \frac{v - v_0}{t}
     \]
@@ -564,7 +570,7 @@
     </p>
 
     \[
-      MV_0 + mv_0 = MV + mv
+      Mu_0 + mv_0 = Mu + mv
     \]
 
     <p>som er bevaringsloven for bevegelsesmengde.</p>

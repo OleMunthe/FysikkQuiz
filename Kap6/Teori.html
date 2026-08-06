@@ -348,9 +348,9 @@
 <ul>
   <li>temperatur \(T\) og varme \(Q\)</li>
     <li>termodynamikkens 1. lov \(\Delta U = Q + W\)</li>
-  <li>termodynamikkens 2. lov \(\Delta S \geq 0\)</li>
-  <li>trykk \(P\)</li>
-  <li>den ideelle gassloven</li>
+  <li>termodynamikkens 2. lov \(\Delta S \geq 0\) hvor \(\Delta S \approx \frac{\Delta Q}{T}\)</li>
+  <li>trykk \(P = \frac{F}{A}\)</li>
+  <li>den ideelle gassloven \(PV = nRT\)</li>
   <li>spesifikk varmekapasitet og faseoverganger</li>
   <li>virkningsgrad \(\eta = \frac{P_{\text{nyttbar}}}{P_{\text{tilført}}}\)</li>
 </ul>
@@ -410,13 +410,6 @@ Rotasjonsenergi er energi et molekyl har fordi det roterer.
 
 
 
-<div class="note">
-<strong>Merk:</strong> Bruken av begrepene "temperatur" og "varme" i hverdagen er ofte feil, f.eks. her:
-<img src="VarmeTemperaturFEIL.png" style="width: 50%;">
-</div>
-
-
-
 
 
 </section>
@@ -437,19 +430,13 @@ Rotasjonsenergi er energi et molekyl har fordi det roterer.
 <h3>Eksempel</h3>
 
 <p>
-En gass er sperret inne i en beholder med et stempel. 
-</p>
-<p>
-Gassen får tilført varme \(2\text{,}00 \text{ kJ}\) og gassen gjør et arbeid \(0\text{,}50 \text{ kJ}\) på stempelet.
+En gass som er sperret inne i en beholder med et stempel får tilført varme \(2\text{,}00 \text{ kJ}\). Gassen gjør et arbeid \(0\text{,}50 \text{ kJ}\) på stempelet (dytter det ut).
 </p>
 
 <p>Hvor mye øker den indre energien?</p>
 
 <div class="solution">
-  <p>Arbeidet er negativt; <em>Gassen gjør et arbeid på omgivelsene</em>, 
-noe vi kan tenke på som at <em>omgivelsene gjør et negativt arbeid på gassen</em>.</p>
   <img src="TD1L1.png" style="width: 30%;">
-<p>Endringen av den indre energien er </p>
 \[
 \Delta U = 2\text{,}00 - 0\text{,}50 = 1\text{,}50 \text{ kJ}
 \]
@@ -476,29 +463,24 @@ E = \frac{3}{2}kT + kT = \frac{5}{2}k T
 </p>
 
 <p>
-Antall molekyler i gassen vår er \(
+Antall molekyler i gassen er \(
 N = 2{,}0 \cdot 6{,}02 \cdot 10^{23}
 \).
 </p>
 
 <p>
-Så temperaturøkningen er gitt ved
+Endringen av den indre energien gir temperaturøkningen:
 </p>
 \[
-\begin{align}
-\Delta E = N \cdot \frac{5}{2} k \Delta T &= \Delta U \\
-\Delta T &= \frac{2\Delta U}{5Nk} = \frac{2\cdot 1{,}50 \cdot 10^3}{5\cdot (2{,}0 \cdot 6{,}02 \cdot 10^{23}) \cdot 1{,}38\cdot 10^{-23}}\approx 36 \text{ K}
-\end{align}
+\Delta U = N \cdot \frac{5}{2} k \Delta T  \;\;\rightarrow\;\;
+\Delta T = \frac{2\Delta U}{5Nk} = \frac{2\cdot 1{,}50 \cdot 10^3}{5\cdot (2{,}0 \cdot 6{,}02 \cdot 10^{23}) \cdot 1{,}38\cdot 10^{-23}}\approx 36 \text{ K}
 \]
 <p>
-Temperaturen øker altså med omtrent \(36\text{ K}\) eller \(36^\circ\text{C}\).
+Temperaturen øker altså med omtrent \(36\text{ K}\) (eller \(36^\circ\text{C}\)).
 </p>
 </div>
 </div>
 
-<div class="note">
-<strong>Merk:</strong> Når det er snakk om temperatur<em>endring</em> er celsius og kelvin det samme.
-</div>
 
 
 </section>
@@ -509,27 +491,77 @@ Temperaturen øker altså med omtrent \(36\text{ K}\) eller \(36^\circ\text{C}\)
 <p>
 Termodynamikkens 2. lov sier at varme går fra et sted med høyere temperatur til et sted med lavere temperatur.
 </p>
-
+  <img src="peis.png" style="width: 42%;">
 <p>
-Når dette skjer, sier vi at entropien \(S\) øker. Litt forenklet kan vi si at entropi er et mål på graden av uorden i et system.
-En alternativ formulering av 2. lov er derfor at den totale entropien i universet alltid øker eller forblir konstant.
+<strong>Entropi (\(S\))</strong> er et mål på hvor spredt varmen er. Når varme sprer seg fra et varmt sted til et kaldt sted, blir energien mer jevnt fordelt, og entropien øker. 
+En alternativ formulering av termodynamikkens 2. lov er derfor at den totale entropien alltid øker eller forblir konstant.
 </p>
 \[
       \Delta S \geq 0
 \]
+<p>Entropiendring er definert ved</p>
+$$
+        \Delta S \approx \frac{\Delta Q}{T}
+$$
+<p>
+Formelen for entropi bruker \(\approx\) fordi formelen strengt tatt bare er gyldig når det skjer en liten varmeoverføring \(\Delta Q\) 
+(så ved større varmeoverføringer må vi dele opp utregningene i små steg).</p>
+
+ <div class="example">
+<h3>Eksempel</h3>
+
+<p>Flammene i en peis har temperatur \(500^{o}\text{C}\) (773 K) og rommet på utsiden har temperatur \(20^{o}\text{C}\) (293 K).</p>
+
+<p>Hvor mye øker entropien i peis-rom-systemet når peisen gir 100 J med varme til rommet?</p>
+
+<div class="solution">
+\[
+\Delta S_{\text{peis}} = \frac{-100 \text{ J}}{773 \text{ K}} = -0\text{,}129 \text{ J/K} \;\;\text{ og }\;\;
+\Delta S_{\text{rom}} = \frac{100 \text{ J}}{293 \text{ K}} = 0\text{,}341 \text{ J/K} \]
+
+Den totale entropiendringen til systemet blir dermed
+\[
+\Delta S_{\text{total}} = -0\text{,}129 \text{ J/K} +  0\text{,}341 \text{ J/K} = 0\text{,}212 \text{ J/K}
+\]
+</div>
+</div>
+
+<div class="note">
+<strong>Merk:</strong> Eksempelet over viser hvorfor entropien alltid øker når varme går fra et sted med høyere temperatur, 
+til et sted med lavere temperatur;
+\[  \frac{Q}{T_{\text{peis}}} < \frac{Q}{T_{\text{rom}}} \;\;\;,\;\;\;\text{når }T_{\text{peis}} > T_{\text{rom}}  \]
+</div>
+
+
+  <p>
+Fra eksempelet over ser vi at entropien øker når energien blir mer spredt utover, noe vi kan tenke på som mer uorden; 
+Det er vanlig å si at entropi er et mål på uorden; Økning i entropi betyr mer uorden.
+    </p>
+
+
+
+
 
 <p>
-Dette betyr at prosesser i naturen har en "retning": De går spontant fra mer ordnede tilstander til mindre ordnede tilstander.
+Termodynamikkens 2. lov gjør at prosesser i naturen har en "retning": Nettoresultatet er alltid at prosesser går fra mer ordnede tilstander til mindre ordnede tilstander.
 For eksempel vil varme fra lufta gå til isbiter, slik at de smelter.
 Det motsatte skjer ikke av seg selv; varme fra vannet går ikke til lufta av seg selv når lufta er varmere enn vannet, slik at vannet fryser til is igjen.
 </p>
 
 <img src="TD2L.png" style="width: 50%;">
 
-<p>
+<div class="note">
+<strong>Merk:</strong> Når vi lager isbiter i et fryseskap, minker entropien i vannet, men motoren på fryseskapet må jobbe, noe som gjør
+at nettoresultatet blir økt entropi i isbit-fryseskap-systemet.<br><br>
+
+<em>Total entropiendring</em> vil alltid være konstant eller øke, selv om deler av systemet kan få mindre entropi.
+</div>
+
+<div class="note">
+<strong>Merk:</strong>
 De fleste lovene i fysikken skiller ikke mellom framover eller bakover i tid, men termofysikkens 2. lov er et unntak. 
 Litt filosofisk kan vi si at det er termofysikkens 2. lov som gjør at tiden går framover.
-</p>
+</div>
 
 </section>
 
@@ -704,14 +736,14 @@ V_k = 0\text{,}93V_0 = 0\text{,}93 \text{ liter}
 </div>
 
 <div class="note">
-<strong>Merk:</strong> HUSK: Når det er snakk om temperatur<em>endring</em> er celsius og kelvin det samme.
+<strong>Merk:</strong> Når det er snakk om temperatur<em>endring</em> er celsius og kelvin det samme.
 </div>
 
 
 
 <p>
 <strong>Smeltevarme</strong> er energien som kreves for å smelte \(1{,}0\) kg av et stoff uten at temperaturen endrer seg.
-Når et stoff smelter, brukes energien til å bryte bindingene mellom partiklene i stoffet, ikke til å øke temperaturen.
+Når et stoff smelter, brukes energien til å bryte kjemiske bindinger mellom partiklene i stoffet, ikke til å øke temperaturen.
 </p>
 
 <p>
@@ -748,7 +780,19 @@ Slike overganger mellom fast stoff, væske og gass kalles <strong>faseoverganger
 
 </table>
 
+<div class="example">
+<h3>Eksempel</h3>
 
+
+<p>
+Hvor mye varme kreves for å smelte en isbit på 100 g?
+</p>
+
+<div class="solution">
+Hvis ikke det skjer noen temperaturendring:
+\[ 334\,000 \frac{\text{J}}{\text{kg}} \cdot 0\text{,}100 \text{ kg} = 33\,400 \text{ J} \]
+</div>
+</div>
 
 
 <div class="example">
