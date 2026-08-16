@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0877ab">
+
+<title>Flervalgsoppgaver Fysikk 1</title>
+
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<link rel="stylesheet" href="../FlervalgsStyle.css">
+<script src="../FlervalgScript.js" defer></script>
+
+<style>
+img {
+    max-height: 300px;
+    max-width: 450px;
+}
+</style>
+</head>
+
+<body>
+
+<a href="../index.html">← Tilbake til hovedsiden</a>
+
+<div class="status">
+    <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+    </div>
+    <div class="teller">
+        Riktig: <span id="riktig">0</span> |
+        Feil: <span id="feil">0</span> |
+        Score: <span id="prosent">0</span>%
+    </div>
+</div>
+
+<div class="container">
+    <div class="box">
+        <p>3 kasser ligger i ro, slik figuren viser. På figuren er kreftene som virker på den midterste kassa tegnet inn.</p>
+
+        <p>Vi tenker oss at kassene ligger i en heis, og at heisen begynner å akselerere oppover.</p>
+
+        <p><strong>Hvordan endres da absoluttverdien til kreftene?</strong></p>
+
+        <form id="quiz">
+            <label class="svar" tabindex="0">
+                <input type="radio" name="svar" value="riktig">
+                <span>50 N øker \( \;\; \; \) 100 N endres ikke \( \;\;\; \) 150 N øker</span>
+            </label>
+
+            <label class="svar" tabindex="0">
+                <input type="radio" name="svar" value="feil">
+                <span>50 N endres ikke \( \;\; \; \) 100 N endres ikke \( \;\;\; \) 150 N øker</span>
+            </label>
+
+            <label class="svar" tabindex="0">
+                <input type="radio" name="svar" value="feil">
+                <span>50 N minker \( \;\; \; \) 100 N endres ikke \( \;\;\; \) 150 N øker</span>
+            </label>
+
+            <label class="svar" tabindex="0">
+                <input type="radio" name="svar" value="feil">
+                <span>50 N minker \( \;\; \; \) 100 N minker \( \;\;\; \) 150 N øker</span>
+            </label>
+        </form>
+
+        <button id="neste" onclick="nesteSporsmal()">Neste spørsmål</button>
+    </div>
+
+    <div class="box" style="display: grid; place-items: center;">
+        <img src="3kasserLøsning.png" alt="">
+    </div>
+</div>
+
+</body>
+</html>

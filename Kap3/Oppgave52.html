@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flervalgsoppgaver Fysikk 1</title>
+
+<!-- MathJax -->
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<link rel="stylesheet" href="../FlervalgsStyle.css">
+
+<script src="../FlervalgScript.js" defer></script>
+
+<style>
+img {
+       max-height: 300px; /* Maks høyde */
+    max-width: 350px; /* Maks bredde*/    
+}
+</style>
+</head>
+
+
+<body>
+
+<a href="../index.html">← Tilbake til hovedsiden</a>
+
+<div class="status">
+    <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+    </div>
+    <div class="teller">
+        Riktig: <span id="riktig">0</span> |
+        Feil: <span id="feil">0</span> |
+        Score: <span id="prosent">0</span>%
+    </div>
+</div>
+
+
+
+
+
+
+
+<div class="container">
+    <div class="box">
+        <p>Et togsett består av et lokomotiv og to identiske vogner. Lokomotivet har masse \(2m\) og hver av vognene har masse \(m\).
+        </p>
+
+        <p>Alle kreftene som virker på den midterste vognen er tegnet inn. <br>
+        (Vi ser bort fra luftmotstand og friksjon på vognene)</p>
+
+        <p><strong>Hvilket alternativ viser best de horisontale kreftene på lokomotivet?</strong><br>
+        (Vi ser bort fra luftmotstand på lokomotivet)</p>
+
+<form id="quiz" class="bilde-grid">
+
+   <label class="svar bilde-svar">
+        <input type="radio" name="svar" value="riktig">
+        <img src="tog1.png" ">
+        <span> </span> 
+    </label>
+
+    <label class="svar bilde-svar">
+        <input type="radio" name="svar" value="feil">
+        <img src="tog2.png" alt=" ">
+        <span> </span>
+    </label>
+
+    <label class="svar bilde-svar">
+        <input type="radio" name="svar" value="feil">
+        <img src="tog3.png" alt=" ">
+        <span> </span>
+    </label>
+
+    <label class="svar bilde-svar">
+        <input type="radio" name="svar" value="feil">
+        <img src="tog4.png" alt=" ">
+        <span> </span>
+    </label>
+
+</form>
+
+        <div id="resultat"></div>
+        <button id="neste" onclick="nesteSporsmal()">Neste spørsmål</button>
+    </div>
+
+   <div class="box" style="display: grid; place-items: center;">
+        <img src="togmidt.png" alt="Kule i horisontal sirkelbane" >
+    </div>
+</div>
+
+
+</body>
+</html>
