@@ -1,428 +1,97 @@
-<!DOCTYPE html>
-<html lang="no">
-<head>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta charset="UTF-8">
   <title>Newtons lover</title>
 
   <!-- MathJax -->
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-  <style>
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      max-width: 900px;
-      margin: auto;
-      line-height: 1.6;
-      background-color: #fafafa;
-    }
-
-    h1, h2, h3 {
-      margin-top: 2em;
-    }
-
-    img {
-      max-width: 100%;
-      display: block;
-      margin: 1em auto;
-    }
-
-    /* ---------- BOKSER ---------- */
-
-    /* Definisjon */
-    .definition {
-      background-color: #ecfeff;
-      border-left: 6px solid #0891b2;
-     padding: 1em 1.5em 0.7em 1.5em;
-      margin: 0em 0;
-      border-radius: 8px;
-    }
-
-    .definition h3::before {
-      content: "📘 ";
-    }
-
-    .definition h3 {
-  margin-top: 0;
-}
-
-.definition > :last-child {
-  margin-bottom: 0;
-}
-
-    /* Eksempel */
-    .example {
-      background-color: #ecfdf5;
-      border: 2px solid #10b981;
-      border-left-width: 6px;
-      padding: 1.2em 1.5em;
-      margin: 2em 0;
-      border-radius: 10px;
-    }
-
-    .example h3 {
-      margin-top: 0;
-      color: #065f46;
-    }
-
-    .example h3::before {
-      content: "📌 ";
-    }
-
-    .solution {
-      background-color: #ffffff;
-      border: 1px dashed #34d399;
-      padding: 1em;
-      margin-top: 1em;
-      border-radius: 6px;
-    }
-
-    /* Merk */
-    .note {
-      background-color: #fff7ed;
-      border-left: 6px solid #f59e0b;
-      padding: 1.2em 1.5em;
-      margin: 2em 0;
-      border-radius: 8px;
-    }
-
-    .note strong::before {
-      content: "⚠️ ";
-    }
-
-    /* Programkode */
-    .codebox {
-      background-color: #0f172a;
-      color: #e5e7eb;
-      padding: 1.5em;
-      border-radius: 10px;
-      margin: 2em 0;
-      overflow-x: auto;
-      font-family: Consolas, Monaco, monospace;
-    }
-
-    .codebox::before {
-      content: "💻 Programkode";
-      display: block;
-      color: #34d399;
-      margin-bottom: 0.8em;
-      font-weight: bold;
-    }
-
-    .outputbox {
-  background-color: #f8fafc;
-  color: #0f172a;
-  border: 1px solid #cbd5e1;
-  border-left: 6px solid #64748b;
-  padding: 1em 1.2em;
-  margin: -1em 0 2em 0;
-  border-radius: 8px;
-  font-family: Consolas, Monaco, monospace;
-  white-space: pre-wrap;
-}
-
-.outputbox::before {
-  content: "🖨️ Utskrift";
-  display: block;
-  font-weight: bold;
-  color: #475569;
-  margin-bottom: 0.5em;
-}
-
-
-.formel-tabell table {
-    border-collapse: collapse;
-    margin: 1rem auto;
-}
-.formel-tabell td {
-    border: 1px solid #999;
-    padding: 18px 28px;
-    text-align: center;
-    vertical-align: middle;
-}
-
-.kode-tabell {
-    margin: 1rem 0;
-    overflow-x: auto;
-}
-
-.kode-tabell table {
-    border-collapse: collapse;
-    width: 100%;
-}
-
-.kode-tabell td {
-    border: 1px solid #999;
-    padding: 12px 16px;
-    vertical-align: top;
-}
-
-.kode-tabell td:first-child {
-    font-weight: bold;
-    white-space: nowrap;
-    width: 22%;
-    background-color: #f8f8f8;
-}
-
-.kode-tabell code {
-    font-family: Consolas, Monaco, "Courier New", monospace;
-    font-size: 0.95em;
-}
-
-.kode-tabell pre {
-    margin: 0;
-    white-space: pre;
-    overflow-x: auto;
-}
-
-
-    /* ===========================
-   Mobiltilpasning
-   =========================== */
-
-@media (max-width: 700px) {
-    .kode-tabell td {
-        padding: 8px 10px;
-    }
-
-    .kode-tabell code,
-    .kode-tabell pre {
-        font-size: 0.85em;
-    }
-  body {
-    padding: 1em;
-    font-size: 1rem;
-  }
-
-  h1 {
-    font-size: 1.7rem;
-  }
-
-  h2 {
-    font-size: 1.4rem;
-  }
-
-  h3 {
-    font-size: 1.2rem;
-  }
-
-  /* Bokser: mindre padding på mobil */
-  .example,
-  .definition,
-  .note,
-  .codebox {
-    padding: 1em;
-    margin: 1.5em 0;
-  }
-  .outputbox {
-  padding: 1em;
-  margin: 1.5em 0;
-}
-
-  /* Bilder: litt større på mobil */
-  img {
-    width: 100% !important;
-    max-width: 100%;
-  }
-
-  /* Programkode: lettere å lese */
-  .codebox {
-    font-size: 0.9rem;
-  }
-
-}
-
-/* ===== Skriv til PDF-knapp ===== */
-
-.print-button {
-  display: block;
-  margin: 1.5em auto;
-  padding: 0.6em 1.4em;
-  font-size: 1rem;
-  font-weight: bold;
-  background-color: #10b981;
-  color: white;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-.print-button:hover {
-  background-color: #059669;
-}
-
-/* Skjul knappen på mobil */
-@media (max-width: 700px) {
-  .print-button {
-    display: none;
-  }
-}
-
-@media print {
-  .print-button {
-    display: none;
-  }
-}
-
-
-/* ===========================
-   PDF / Utskrift
-   =========================== */
-
-@media print {
-
-  /* Generelle marger for A4 */
-  body {
-    margin: 1.5cm;
-    background: white;
-  }
-
-  /* Overskrifter starter på ny side */
-  h1,
-  h2 {
-    page-break-before: always;
-  }
-
-  /* Aldri del disse boksene over sider */
-  .definition,
-  .example,
-  .note,
-  .codebox {
-    page-break-inside: avoid;
-  }
-  .outputbox {
-  page-break-inside: avoid;
-}
-
-  /* Tillat at løsninger deles om nødvendig */
-  .solution {
-    page-break-inside: auto;
-  }
-
-  /* Bilder bør heller flyttes enn å deles */
-  img {
-    page-break-inside: avoid;
-  }
-
-  /* PDF skal ikke vise knappen */
-  .print-button {
-    display: none !important;
-  }
-}
-@media print {
-  .no-print {
-    display: none;
-  }
-@page {
-  size: A4;
-  margin: 1.5cm;
-}
-
-@media print {
-  html, body {
-    margin: 0;
-    padding: 0;
-  }
-
-  .print-scale {
-    width: 900px;
-    transform: scale(1);
-    transform-origin: top left;
-  }
-}}
-  </style>
+<link rel="stylesheet" href="styleTeori.css">
 </head>
 
 <body>
+<nav class="side-menu" aria-label="Innholdsfortegnelse">
+<a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+<br>
+<strong>Innhold</strong>
+<a href="#del-0">Sammendrag</a>
+<a href="#del-1">Newtons 1. og 2. lov</a>
+<a href="#del-2">Newtons 3. lov og tyngdekraften</a>
+<a href="#del-3">Friksjonskraft</a>
+<a href="#del-4">Luftmotstand</a>
+</nav>
+
+
 <div class="print-scale">
-<a href="../index.html" class="no-print">← Tilbake til hovedsiden</a>
-<button class="print-button" onclick="window.print()">
-  🖨️ Skriv til PDF
-</button>
+
+<button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
 
 
 <main>
   <h1>Newtons lover og krefter</h1>
 
+  <section id="del-0">
+    <strong>Sammendrag</strong>
   <p>Du skal ha kompetanse om</p>
   <ul>
-    <li>Newtons 1. lov \(\Sigma F = 0 \Leftrightarrow v = \text{konstant}\)</li>
-    <li>Newtons 2. lov \(\Sigma \vec{F} = m\vec{a}\)</li>
-    <li>Newtons 3. lov \(\vec{F} = -\vec{F}^{*}\)</li>
-    <li>tyngdekraften \(G = mg\)</li>
-    <li>friksjonskraft \(R = \mu N\)</li>
-    <li>programmering for å gjøre numeriske beregninger med krefter og rettlinjet bevegelse</li>
+    <li>Newtons lover og tyngdekraften:</li>
+    <ul>
+      <li>Newtons 1. lov \(\Sigma F = 0 \Leftrightarrow v = \text{konstant}\)</li>
+      <li>Newtons 2. lov \(\Sigma \vec{F} = m\vec{a}\)</li>
+      <li>Newtons 3. lov \(\vec{F} = -\vec{F}^{*}\)</li>
+      <li>tyngdekraften \(G = mg\)</li>
+      <img src="FmotF.png" alt=" " style="width: 37%; margin-left: 0; margin-right: auto;">
+    </ul>
+    <li>friksjonskraft: \(R = \mu N\)</li>
+<img src="friksjondytt.png" alt=" " style="width: 42%; margin-left: 0; margin-right: auto;">
+    <li>luftmotstand: \(L = kv\) eller \(L = kv^2\)</li>
+    <img src="Luft.png" alt=" " style="width: 42%;margin-left: 0; margin-right: auto;">
   </ul>
+  </section>
 
-  <section>
+  <section id="del-1">
     <h2>Newtons 1. og 2. lov</h2>
 
     <p><strong>Newtons 1. lov:</strong> \(\Sigma F = 0 \Leftrightarrow v = \text{konstant}\)<br>
     Et legeme er i ro eller i konstant fart dersom summen av kreftene \(\Sigma F\) som virker på det er null.</p>
 
+    <p>Vi kan tenke på Newtons 1. lov slik: Å være i ro, er egentlig det samme som å bevege seg med konstant fart;
+      Om du er i ro, eller har konstant fart, avhenger bare av hvor noen ser deg fra.
+    </p>
+ <img src="TogN1.png" alt="Kasser som blir dratt hver sin vei" style="width: 67%;">
+ 
+ <p>En kraft er noe som kan endre farten din. Hvordan krefter endrer farten, kommer fram i Newtons 2. lov.</p>
+
     <p><strong>Newtons 2. lov:</strong> \(\Sigma \vec{F} = m\vec{a}\)<br>
     Summen av kreftene \(\Sigma F\) som virker på et objekt er proporsjonal med akselerasjonen til objektet. Proporsjonalitetskonstanten er massen til objektet.</p>
 
-      <div class="note">
+
+
+    <div class="example">
+      <h3>Eksempel</h3>
+      <p>En kasse med masse 5,0 kg blir dratt med en kraft 20 N mot venstre og en kraft 60 N mot høyre.
+        Det virker ikke friksjon mellom underlaget og kassa.
+      </p>
+        <img src="taukamp.png" alt="Kasser som blir dratt hver sin vei" style="width: 42%;">
+
+      <p>Hvor stor akselerasjon har kassa?</p>
+
+      <div class="solution">
+        Newtons 2. lov gir
+        \[
+        \Sigma F = ma \;\;\; \Rightarrow \;\;\; a = \frac{F}{m} = \frac{60 - 20}{5} = \frac{40}{5} = 8\text{,}0 \text{ m/s}^2
+        \]
+      </div>
+    </div>
+
+          <div class="note">
       <strong>Merk</strong>:
-      Newtons 1. lov kan sees på som et spesialtilfelle av Newtons 2. lov, når \(a = 0\). 
-    </div>
-
-  <div class="note">
-      <strong>Merk:</strong> Måleenheten for kraft heter Newton, og er gitt ved \( \text{N} = \text{kg m/s}^2 \).
-    </div>
-
-    <div class="note">
-      <strong>Merk:</strong>
-      Vi tegner en kraft som en pil, som kalles en <em>vektor</em>, som starter der kraften angriper legemet. Hvis vi har flere krefter, skal lengdene av vektorene vise størrelsesforholdet mellom kreftene.
-    </div>
-
-    <div class="example">
-      <h3>Eksempel</h3>
-
-        <img src="KasseDytt2.png" alt="Kasser som dyttes" style="width: 60%;">
-
-      <p>Hvor stor akselerasjon har hver av boksene?</p>
-
-      <div class="solution">
-        \[
-        a_1 = \frac{\Sigma F}{m_1}
-        =
-        \frac{30}{20}
-        =
-        1\text{,}5 \text{ m/s}^2
-       \;\;\;\;\;\;
-        a_2 = \frac{\Sigma F}{m_2}
-        =
-        \frac{30}{10}
-        =
-        2\text{,}0 \text{ m/s}^2
-        \]
-      </div>
-    </div>
-
-    <div class="example">
-      <h3>Eksempel</h3>
-
-      <p>Bestem akselerasjonen til boksene over hvis det virker en friksjonskraft 10 N fra gulvet på hver av boksene.</p>
-
-      <div class="solution">
-        <p>Summen av kreftene på hver kasse er nå \(\Sigma F = 30 - 10 = 20\text{ N}\).</p>
-
-        \[
-        a_1 = \frac{\Sigma F}{m_1}
-        =
-        \frac{20}{20}
-        =
-        1\text{,}0 \text{ m/s}^2
-        \;\;\; \text{ og } \;\;\;
-        a_2 = \frac{\Sigma F}{m_2}
-        =
-        \frac{20}{10}
-        =
-        2\text{,}0 \text{ m/s}^2
-        \]
-      </div>
+      <ul>
+        <li>Newtons 1. lov kan sees på som et spesialtilfelle av Newtons 2. lov, når \(a = 0\). </li>
+        <br>
+        <li>Vi tegner en kraft som en pil, som kalles en <em>vektor</em>, som starter der kraften angriper legemet. Hvis vi har flere krefter, skal lengdene av vektorene vise størrelsesforholdet mellom kreftene.</li>
+        <br>
+        <li>Måleenheten for kraft heter Newton, og er gitt ved \( \text{N} = \text{kg m/s}^2 \).</li>
+      </ul>
     </div>
 
   
@@ -431,38 +100,53 @@
 
 
 
-  <section>
+  <section id="del-2">
     <h2>Newtons 3. lov og tyngdekraft</h2>
 
     <p><strong>Newtons 3. lov:</strong> \(\vec{F} = -\vec{F}^{*}\)<br>
-      En kraft virker alltid mellom to legemer A og B. Når det virker en kraft \(F\) fra A på B,
+      En kraft virker alltid mellom to legemer A og B. <br>
+      Når det virker en kraft \(F\) fra A på B,
       virker det alltid en like stor, men motsatt rettet kraft \(-F^{*}\) fra B på A.
     </p>
+         <img src="AnneBrorN3.png" alt="Kari dytter på Per, og en kraft virker tilbake på Kari" style="width: 52%;">
 
   <p><strong>Tyngdekraft:</strong> \(G = mg\) <br>
-  Tyngdekraften trekker alle ting mot sentrum av jorda. I fritt fall, uten luftmotstand, er tyngdekraften så stor at akselersjonen er lik tyngdeakselerasjonen \(g = 9\text{,}81 \text{ m/s}^2 \).
+  Tyngdekraften trekker alle ting mot sentrum av jorda.<br>
+  I fritt fall, uten luftmotstand, er tyngdekraften så stor at akselersjonen er lik tyngdeakselerasjonen \(g = 9\text{,}81 \text{ m/s}^2 \).<br>
+  (Når ikke vi bruker kalkulator, bruker vi \(g \approx 10 \text{ m/s}^2\))
   </p>
+
+            <div class="note">
+      <strong>Merk</strong>:
+      Det er egentlig bare nær jordoverflaten at tyngdeakselerasjonen er \(g = 9\text{,}81 \text{ m/s}^2 \).<br><br>
+      Generelt er tyngdeakselerasjonen rundt en planet (eller måne) gitt ved
+      \[  g = 6\text{,}67 \cdot 10^{-11} \cdot \frac{M}{r^2} \;\;,\;\; \text{ hvor \(M\) er planetens masse og \(r\) avstanden til planetens sentrum.} \]
+      Uttrykket over er utenfor pensum i Fysikk 1 (men en viktig del av Fysikk 2).
+    </div>
 
   <div class="example">
       <h3>Eksempel</h3>
 
-      <p>Et eple henger i ro  fra en gren.</p>
+      <p>Et eple med masse 0,500 kg henger i ro  fra en gren.</p>
 
-      <p>Beskriv kreftene og motkreftene som virker på et eplet.</p>
+      <p>Tegn og beregn kreftene og motkreftene som virker på et eplet.</p>
 
       <div class="solution">
       <img src="N3.png" alt="Krefter på eple" style="width: 60%;">
       Det virker to krefter på eplet: 
       <ul>
-        <li>Tyngdekraften \(G\), som prøver å trekke eplet nedover</li>
-        <li>En kraft \(S\) fra grenen som holder det oppe</li>
+        <li>Tyngdekraften \(G = mg = 0\text{,}500\cdot 10 = 5\text{,}0 \text{ N}\) på eplet, som prøver å trekke eplet nedover.</li>
+        <li>En kraft \(S = G = 5\text{,}0 \text{ N}\) på eplet fra grenen, som holder det oppe.
+          <br>(\(S=G\) fordi eplet henger i ro - dette er <em>ikke</em> motkrefter!)
+        </li>
       </ul>
         
       Motkreftene:
       <ul>
-        <li>Motkraften til \(G\) er en kraft \(G^*\) som prøver å trekke bakken oppover</li>
-        <li>Motkraften til \(S\) er en kraft \(S^*\) som prøver å trekke grenen nedover</li>
+        <li>Motkraften til \(G\) er en kraft \(G^*= 5\text{,}0 \text{ N} \) på jorda, som prøver å trekke jordkloden oppover.</li>
+        <li>Motkraften til \(S\) er en kraft \(S^* = 5\text{,}0 \text{ N}\) på grenen, som prøver å trekke grenen nedover.</li>
       </ul>
+
       </div>
     </div>
 
@@ -472,7 +156,7 @@
       <h3>Eksempel</h3>
 
       <p>En boks med masse 20 kg ligger i ro på et horisontalt gulv.</p>
-      <p>Bestem kreftene som virker på boksen.</p>
+      <p>Bestem kreftene som virker på boksen, og bestem motkreftene til disse kreftene.</p>
 
       <div class="solution">
         <p>Tyngdekraften er</p>
@@ -486,6 +170,8 @@
         <figure>
           <img src="boksro.png" alt="Boks i ro" style="width: 25%;">
         </figure>
+        Motkraften til tyngdekraften er en kraft som trekker jordkloden oppover med en kraft 200 N.<br>
+        Motkraften til normalkraften er en kraft som dytter gulvet nedover med en kraft 200 N.
       </div>
     </div>
 
@@ -498,7 +184,7 @@
       <h3>Eksempel</h3>
 
       <p>En boks med masse 20 kg ligger i en heis. Heisen akselererer oppover med en akselerasjon på 2,0 m/s\(^2\).</p>
-      <p>Bestem kreftene som virker på boksen.</p>
+      <p>Bestem kreftene som virker på boksen, og bestem motkreftene til disse kreftene.</p>
 
       <div class="solution">
         <p>Tyngdekraften er \(G = mg = 20 \cdot 10 = 200 \text{ N}\).</p>
@@ -506,7 +192,8 @@
         <p>Summen av kreftene er  \(\Sigma F = ma = 20 \cdot 2,0 = 40 \text{ N}\), så normalkraften må være \(240 \text{ N}\).</p>
         
           <img src="boksheis.png" alt="Boks i heis" style="width: 37%;">
-
+        Motkraften til tyngdekraften er en kraft som trekker jordkloden oppover med en kraft 200 N.<br>
+        Motkraften til normalkraften er en kraft som dytter gulvet nedover med en kraft 240 N.
       </div>
     </div>
 
@@ -543,18 +230,14 @@
        Tegn og beregn kreftene som virker på den midterste vogna.
 
       <div class="solution">
-        Siden toget ikke beveger seg i vertikal retning, så gir Newtons lover at tyngdekraften og normalkraften er like store, og gitt ved 
-        \[  N = G = mg = 5000 \cdot 10 = 50 \text{ kN} \]
-        Den midterste vogna blir dratt framover av lokomotivet og bakover av den bakerste vogna.<br><br>
-
-        Siden akselerasjonen er \(5\text{,}0 \text{ m/s}^2\), så er summen av kreftene på både den bakerste og den midterste vogna
-        \[ \Sigma F = ma = 5000 \cdot 5\text{,}0 = 25 \text{ kN}  \]
-        Newtons 3. lov gir at den midterste vogna da blir dratt bakover med en kraft \(B = 25 \text{ kN}\).<br><br>
-
-        Newtons 2. lov gir at trekk-kraften \(T\) som virker på den midterste vogna fra lokomotivet da er
-        \[  \Sigma F = T - B \;\;\; \Rightarrow \;\;\; T = \Sigma F + B = ma + B = 5000 \cdot 5\text{,}0 + 25\,000 = 50 \text{ kN}  \]
-        
         <img src="Togkreft.png" alt="Togsett" style="width: 42%;">
+        Siden toget ikke beveger seg i vertikal retning, så gir Newtons lover at tyngdekraften og normalkraften er like store, slik at de utligner hverandre.
+        De er gitt ved 
+        \[  N = G = mg = 5000 \text{ kg} \cdot 10 \text{ m/s}^2 = 50\,000 \text{ N} = 50 \text{ kN} \]
+        Det virker en kraft fra lokomotivet, som drar begge vognene framover:
+        \[  F = ma = \left( 5000 \text{ kg} + 5000 \text{ kg} \right) \cdot 5\text{,}0 \text{ m/s}^2 = 50\,000 \text{ N} = 50 \text{ kN} \]
+        Den bakerste vogna blir dratt framover, og motkraften til denne kraften drar den midterste vognen bakover, med kraften
+        \[  F = ma = 5000 \text{ kg}  \cdot 5\text{,}0 \text{ m/s}^2 = 25\,000 \text{ N} = 25 \text{ kN} \]        
       </div>
     </div>
 
@@ -565,7 +248,7 @@
 
 
 
-  <section>
+  <section id="del-3">
     <h2>Friksjonskraft</h2>
 
     <p>
@@ -575,6 +258,38 @@
       \]
       hvor \(\mu\) kalles friksjonstallet, eller glidefriksjonstallet, og er forskjellig mellom ulike legemer.
     </p>
+<div class="example">
+      <h3>Eksempel</h3>
+
+      <p>
+      Figuren viser alle kreftene som virker på en kasse som dyttes.</p>
+
+      <img src="friksjondytt2.png" alt="Krefter på en kasse som dyttes" style="width: 37%;">
+
+      <p>Bestem friksjonstallet mellom kassa og underlaget.</p>
+
+      <div class="solution">
+      \[  R = \mu N \;\;\; \Rightarrow \;\;\; \mu = \frac{R}{N} = \frac{150 \text{ N}}{200 \text{ N}} = \frac{3}{4} = 0\text{,}75 \]
+      </div>
+    </div>
+
+    <div class="example">
+      <h3>Eksempel</h3>
+
+      <p>
+      En bil akselerer med 7,5 m/s\(^2\) på et horisontalt underlag.</p>
+
+      <img src="racera.png" alt="En bil som akselerer med 7,5m/s2" style="width: 67%;">
+
+      <p>Bestem hva friksjonstallet mellom dekkene og bakken minst må være.</p>
+
+      <div class="solution">
+        For at dekkene ikke skal gli, må friksjonen minst være gitt ved
+      \[  R = ma = \mu N,\;\;\;\text{ hvor } N = mg\;\;\; \Rightarrow \;\;\; ma = \mu \cdot mg \;\;\; \Rightarrow \mu = \frac{a}{g} = \frac{7\text{,}5 \text{ m/s}^2}{10 \text{ m/s}^2} = 0\text{,}75 \]
+      </div>
+    </div>
+
+
 
     <p>
       Når et legeme ligger i ro, har vi et annet friksjonstall enn <em>glidefriksjonstallet</em>. Dette friksjonstallet er større enn glidefriksjonstallet.
@@ -584,7 +299,7 @@
       <h3>Eksempel</h3>
 
       <p>
-      Vi trekker en kloss med masse 125 g bortover et horisontalt gulv. Klossen ligger først i ro, før vi øker kraften gradvis helt til klossen begynner å bevege seg med en konstant fart.</p>
+      Vi trekker en kloss med masse 125 g bortover et horisontalt gulv. Klossen ligger først i ro, før vi øker kraften gradvis helt til klossen begynner å bevege seg med en konstant fart etter ca. 1,5 sekunder.</p>
 
       <p>
       Ved hjelp av en kraftmåler lager vi en graf som viser kraften vi trekker med som funksjon av tid:
@@ -592,10 +307,10 @@
 
       <img src="sfriksjon.png" alt="Friksjonskraft på boks" style="width: 67%;">
 
-      <p>Bestem friksjonstallet mellom klossen og underlaget.</p>
+      <p>Bestem glidefriksjonstallet mellom klossen og underlaget.</p>
 
       <div class="solution">
-        Vi ser at friksjonskraften er ca. 0,25 N. Dette gir
+        Vi ser at friksjonskraften er ca. 0,25 N når farten er konstant. Dette gir
         \[ R = \mu \cdot N \;\;\; \rightarrow \;\;\; \mu = \frac{R}{N} = \frac{R}{mg} = \frac{0\text{,}25}{0\text{,}125 \cdot 10} = 0\text{,}20  \]
       </div>
     </div>
@@ -612,33 +327,28 @@
       <p>Bestem akselerasjonen til kassa.</p>
 
       <div class="solution">
-        <p>Tyngdekraften er</p>
+        <img src="Friksjon.png" alt="Friksjonskraft på boks" style="width: 35%;">
+        <p>Normalkraften og tyngdekraften er</p>
 
         \[
-        G = mg = 20 \cdot 10 = 200 \text{ N}
+        N = G = mg = 20 \cdot 10 = 200 \text{ N}
         \]
-
-        <p>Normalkraften er like stor som tyngdekraften, siden kassa ikke beveger seg i vertikal retning.</p>
-
-        <p>Friksjonskraften er</p>
+        <p>Friksjonskraften er dermed gitt ved</p>
 
         \[
         R = \mu N = 0\text{,}25 \cdot 200 = 50 \text{ N}
-        \]
-
-        Vi kan tegne en figur som viser kreftene:
-          <img src="Friksjon.png" alt="Friksjonskraft på boks" style="width: 50%;">
+        \]       
  
-        Her ser vi at summen av kreftene gir følgende akselerasjon:
+        Newtons 2. lov gir akselerasjonen:
 
         \[
+        \Sigma F = ma \;\;\; \Rightarrow \;\;\;
         a = \frac{\Sigma F}{m}
         =
         \frac{300 - 50}{20}
         =
         \frac{250}{20}
-        =
-        12\text{,}5 \text{ m/s}^2 = 13 \text{ m/s}^2
+         = 13 \text{ m/s}^2
         \]
       </div>
     </div>
@@ -646,14 +356,52 @@
 
 
 
-<section>
-<h2>Numeriske beregninger og luftmotstand</h2>
+<section id="del-4">
+<h2>Luftmotstand</h2>
 
 <p>Luftmotstanden \(L\), kraften lufta bremser et legeme med, er med god tilnærming gitt ved</p>
 
 \[   L = k \cdot v^2 \text{ (når \(v\) > }3\text{ m/s)} \;\;\;\;\;,\;\;\;\;  L = k \cdot v \text{ (når \(v\) < }3\text{ m/s)} \]
 
 <p>hvor \(k\) er en konstant som avhenger av formen og størrelsen til legemet.</p>
+
+<p>Luftmotstanden virker i motsatt retning av farten, og er større, jo større farten er.
+  <br><br>
+  
+  Når en ball kastes opp i lufta,
+  virker først luftmotstanden nedover, og minker mot null på toppen.
+  På vei ned virker luftmotstanden oppover, og øker når farten øker.
+  Hvis ballen faller lenge nok, blir luftmotstanden like stor som gravitasjonskraften på vei nedover; 
+  Ballen faller da med en konstant fart.
+</p>
+
+<img src="Luft.png" alt=" " style="width: 52%;">
+<p>
+For å bestemme luftmotstandskoeffisienten \(k\) kan vi ta utgangspunkt i terminalfarten; Farten legemet får etter lang tid.
+</p>
+
+ <div class="example">
+      <h3>Eksempel</h3>
+
+       <img src="TommyPrekestolen.png" alt="Snøball som faller utfor en klippe" style="width: 30%;">
+
+       <p>En snøball med masse 15 kg faller utfor kanten av en høy klippe.
+        Etter noen sekunder får snøballen en konstant fart 5,0 m/s.
+       </p>
+
+      <p>Bestem luftmotstandskoeffisienten.</p>
+
+      <div class="solution">
+      <p>
+Når farten er konstant, gir Newtons 1. lov at luftmotstanden (oppover) må være like stor som tyndekraften (nedover), altså
+      </p>
+      \[  L = G \;\; \Rightarrow \;\; k \cdot v^2 = mg \;\; \Rightarrow \;\; k = \frac{mg}{v^2} = \frac{15 \cdot 9\text{,}81}{5\text{,}0^2} \approx 5\text{,}89 \text{ kg/m} \]
+      
+         
+ 
+     
+      </div>
+    </div>
 
 <p>Siden luftmotstanden gjør at akselerasjonen ikke er konstant, må vi ofte programmere når vi regner med luftmotstand. Nedenfor er standardkoden vi bruker til dette.</p>
 

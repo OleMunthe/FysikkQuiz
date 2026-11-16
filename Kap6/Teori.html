@@ -1,361 +1,62 @@
-<!DOCTYPE html>
-<html lang="no">
-<head>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta charset="UTF-8">
   <title>Termofysikk</title>
 
   <!-- MathJax -->
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-  <style>
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      max-width: 900px;
-      margin: auto;
-      line-height: 1.6;
-      background-color: #fafafa;
-    }
-
-    h1, h2, h3 {
-      margin-top: 2em;
-    }
-
-    img {
-      max-width: 100%;
-      display: block;
-      margin: 1em auto;
-    }
-
-   /* ---------- BOKSER ---------- */
-
-    /* Definisjon */
-    .definition {
-      background-color: #ecfeff;
-      border-left: 6px solid #0891b2;
-     padding: 1em 1.5em 0.7em 1.5em;
-      margin: 0em 0;
-      border-radius: 8px;
-    }
-
-    .definition h3::before {
-      content: "📘 ";
-    }
-
-    .definition h3 {
-  margin-top: 0;
-}
-
-.definition > :last-child {
-  margin-bottom: 0;
-}
-
-    /* Eksempel */
-    .example {
-      background-color: #ecfdf5;
-      border: 2px solid #10b981;
-      border-left-width: 6px;
-      padding: 1.2em 1.5em;
-      margin: 2em 0;
-      border-radius: 10px;
-    }
-
-    .example h3 {
-      margin-top: 0;
-      color: #065f46;
-    }
-
-    .example h3::before {
-      content: "📌 ";
-    }
-
-    .solution {
-      background-color: #ffffff;
-      border: 1px dashed #34d399;
-      padding: 1em;
-      margin-top: 1em;
-      border-radius: 6px;
-    }
-
-    /* Merk */
-    .note {
-      background-color: #fff7ed;
-      border-left: 6px solid #f59e0b;
-      padding: 1.2em 1.5em;
-      margin: 2em 0;
-      border-radius: 8px;
-    }
-
-    .note strong::before {
-      content: "⚠️ ";
-    }
-
-    /* Programkode */
-    .codebox {
-      background-color: #0f172a;
-      color: #e5e7eb;
-      padding: 1.5em;
-      border-radius: 10px;
-      margin: 2em 0;
-      overflow-x: auto;
-      font-family: Consolas, Monaco, monospace;
-    }
-
-    .codebox::before {
-      content: "💻 Programkode";
-      display: block;
-      color: #34d399;
-      margin-bottom: 0.8em;
-      font-weight: bold;
-    }
-
-    .outputbox {
-  background-color: #f8fafc;
-  color: #0f172a;
-  border: 1px solid #cbd5e1;
-  border-left: 6px solid #64748b;
-  padding: 1em 1.2em;
-  margin: -1em 0 2em 0;
-  border-radius: 8px;
-  font-family: Consolas, Monaco, monospace;
-  white-space: pre-wrap;
-}
-
-.outputbox::before {
-  content: "🖨️ Utskrift";
-  display: block;
-  font-weight: bold;
-  color: #475569;
-  margin-bottom: 0.5em;
-}
-
-
-.formel-tabell table {
-    border-collapse: collapse;
-    margin: 1rem auto;
-}
-.formel-tabell td {
-    border: 1px solid #999;
-    padding: 18px 28px;
-    text-align: center;
-    vertical-align: middle;
-}
-
-.kode-tabell {
-    margin: 1rem 0;
-    overflow-x: auto;
-}
-
-.kode-tabell table {
-    border-collapse: collapse;
-    width: 100%;
-}
-
-.kode-tabell td {
-    border: 1px solid #999;
-    padding: 12px 16px;
-    vertical-align: top;
-}
-
-.kode-tabell td:first-child {
-    font-weight: bold;
-    white-space: nowrap;
-    width: 22%;
-    background-color: #f8f8f8;
-}
-
-.kode-tabell code {
-    font-family: Consolas, Monaco, "Courier New", monospace;
-    font-size: 0.95em;
-}
-
-.kode-tabell pre {
-    margin: 0;
-    white-space: pre;
-    overflow-x: auto;
-}
-
-
-    /* ===========================
-   Mobiltilpasning
-   =========================== */
-
-@media (max-width: 700px) {
-    .kode-tabell td {
-        padding: 8px 10px;
-    }
-
-    .kode-tabell code,
-    .kode-tabell pre {
-        font-size: 0.85em;
-    }
-  body {
-    padding: 1em;
-    font-size: 1rem;
-  }
-
-  h1 {
-    font-size: 1.7rem;
-  }
-
-  h2 {
-    font-size: 1.4rem;
-  }
-
-  h3 {
-    font-size: 1.2rem;
-  }
-
-  /* Bokser: mindre padding på mobil */
-  .example,
-  .definition,
-  .note,
-  .codebox {
-    padding: 1em;
-    margin: 1.5em 0;
-  }
-  .outputbox {
-  padding: 1em;
-  margin: 1.5em 0;
-}
-
-  /* Bilder: litt større på mobil */
-  img {
-    width: 100% !important;
-    max-width: 100%;
-  }
-
-  /* Programkode: lettere å lese */
-  .codebox {
-    font-size: 0.9rem;
-  }
-
-}
-
-/* ===== Skriv til PDF-knapp ===== */
-
-.print-button {
-  display: block;
-  margin: 1.5em auto;
-  padding: 0.6em 1.4em;
-  font-size: 1rem;
-  font-weight: bold;
-  background-color: #10b981;
-  color: white;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-.print-button:hover {
-  background-color: #059669;
-}
-
-/* Skjul knappen på mobil */
-@media (max-width: 700px) {
-  .print-button {
-    display: none;
-  }
-}
-
-@media print {
-  .print-button {
-    display: none;
-  }
-}
-
-
-/* ===========================
-   PDF / Utskrift
-   =========================== */
-
-@media print {
-
-  /* Generelle marger for A4 */
-  body {
-    margin: 1.5cm;
-    background: white;
-  }
-
-  /* Overskrifter starter på ny side */
-  h1,
-  h2 {
-    page-break-before: always;
-  }
-
-  /* Aldri del disse boksene over sider */
-  .definition,
-  .example,
-  .note,
-  .codebox {
-    page-break-inside: avoid;
-  }
-  .outputbox {
-  page-break-inside: avoid;
-}
-
-  /* Tillat at løsninger deles om nødvendig */
-  .solution {
-    page-break-inside: auto;
-  }
-
-  /* Bilder bør heller flyttes enn å deles */
-  img {
-    page-break-inside: avoid;
-  }
-
-  /* PDF skal ikke vise knappen */
-  .print-button {
-    display: none !important;
-  }
-}
-@media print {
-  .no-print {
-    display: none;
-  }
-@page {
-  size: A4;
-  margin: 1.5cm;
-}
-
-@media print {
-  html, body {
-    margin: 0;
-    padding: 0;
-  }
-
-  .print-scale {
-    width: 900px;
-    transform: scale(1);
-    transform-origin: top left;
-  }
-}}
-  </style>
+<link rel="stylesheet" href="styleTeori.css">
 </head>
 
 <body>
+<nav class="side-menu" aria-label="Innholdsfortegnelse">
+<a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+<br>
+<strong>Innhold</strong>
+<a href="#del-0">Sammendrag</a>
+<a href="#del-1">Varme og temperatur</a>
+<a href="#del-2">Termodynamikkens 1. lov</a>
+<a href="#del-3">Termodynamikkens 2. lov</a>
+<a href="#del-4">Trykk</a>
+<a href="#del-5">Den ideelle gassloven</a>
+<a href="#del-6">Varmekapasitet og faseoverganger</a>
+<a href="#del-7">Virkningsgrad</a>
+</nav>
+
+
 <div class="print-scale">
-<a href="../index.html" class="no-print">← Tilbake til hovedsiden</a>
-<button class="print-button" onclick="window.print()">
-  🖨️ Skriv til PDF
-</button>
+
+<button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
 
 <main>
 
 <h1>Termofysikk</h1>
 
+<section id="del-0">
+  <strong>Sammendrag</strong>
 <p>Du skal ha kompetanse om</p>
 <ul>
   <li>temperatur \(T\) og varme \(Q\)</li>
-    <li>termodynamikkens 1. lov \(\Delta U = Q + W\)</li>
-  <li>termodynamikkens 2. lov \(\Delta S \geq 0\) hvor \(\Delta S \approx \frac{\Delta Q}{T}\)</li>
-  <li>trykk \(P = \frac{F}{A}\)</li>
-  <li>den ideelle gassloven \(PV = nRT\)</li>
-  <li>spesifikk varmekapasitet og faseoverganger</li>
-  <li>virkningsgrad \(\eta = \frac{P_{\text{nyttbar}}}{P_{\text{tilført}}}\)</li>
+  <br>
+    <li>termodynamikkens 1. lov: \(\Delta U = Q + W\)</li>
+  <br>
+    <li>termodynamikkens 2. lov: \(\Delta S \geq 0\) hvor \(\Delta S \approx \frac{\Delta Q}{T}\)</li>
+  <br>
+    <li>trykk: \(P = \frac{F}{A}\)</li>
+  <br>
+    <li>den ideelle gassloven: \(PV = nRT\)</li>
+  <br>
+    <li>spesifikk varmekapasitet og faseoverganger</li>
+  <br>
+    <li>virkningsgrad: \(\eta = \frac{P_{\text{nyttbar}}}{P_{\text{tilført}}}\)</li>
 </ul>
+</section>
 
-<section>
+
+
+
+
+<section id="del-1">
 <h2>Varme og temperatur</h2>
 
 <p><strong>Varme</strong> (\(Q\)) er energi som overføres fra et sted til et annet på grunn av temperaturforskjell.</p>
@@ -374,7 +75,7 @@ Sammenhengen mellom temperatur og den gjennomsnittlige kinetiske energien til ga
 E_k = \frac{3}{2}kT
 \]
 <p>
-hvor \(k = 1\text{,}38 \cdot 10^{-23}\,\text{J/K}\) er Boltzmanns konstant.
+hvor \(k = 1\text{,}38 \cdot 10^{-23}\,\text{J/K}\) er Boltzmanns konstant og temperaturen \(T\) måles i kelvin.
 </p>
 
 <div class="example">
@@ -407,21 +108,25 @@ E = \frac{3}{2}kT + kT = \frac{5}{2}kT
 \]
 Rotasjonsenergi er energi et molekyl har fordi det roterer.
 </div>
-
-
-
-
-
 </section>
 
 
-<section>
+
+
+
+
+
+
+
+
+
+<section id="del-2">
 <h2>Termodynamikkens 1. lov</h2>
 <p>Termodynamikkens 1. lov sier at endringen av den indre energien \(\Delta U\) i en gass er summen av varmen \(Q\) og arbeidet \(W\) som gjøres på gassen,</p>
 \[
 \Delta U = Q + W
 \]
-<p>økning av den indre energien kan f.eks. bety at temperaturen øker.</p>
+<p>En økning av den indre energien \(U\) kan f.eks. bety at temperaturen øker, eller at det skjer en kjemisk reaksjon som krever energi.</p>
 
 
 
@@ -464,8 +169,8 @@ E = \frac{3}{2}kT + kT = \frac{5}{2}k T
 
 <p>
 Antall molekyler i gassen er \(
-N = 2{,}0 \cdot 6{,}02 \cdot 10^{23}
-\).
+N = 2{,}0 \text{ mol} = 2{,}0 \cdot 6{,}02 \cdot 10^{23} \text{ stk.}
+\)
 </p>
 
 <p>
@@ -476,16 +181,32 @@ Endringen av den indre energien gir temperaturøkningen:
 \Delta T = \frac{2\Delta U}{5Nk} = \frac{2\cdot 1{,}50 \cdot 10^3}{5\cdot (2{,}0 \cdot 6{,}02 \cdot 10^{23}) \cdot 1{,}38\cdot 10^{-23}}\approx 36 \text{ K}
 \]
 <p>
-Temperaturen øker altså med omtrent \(36\text{ K}\) (eller \(36^\circ\text{C}\)).
+Temperaturen øker altså med omtrent \(36\text{ K}\) (som er det samme som at den øker med \(36^\circ\text{C}\)).
 </p>
 </div>
 </div>
 
+<div class="note">
+<strong>Merk:</strong> I eksempelet over bruker vi begrepet "mol", som betyr \(6{,}02 \cdot 10^{23} \text{ stk.}\)<br><br>
 
+"mol" brukes mye i termofysikk (og kjemi) for å slippe å skrive tierpotenser. Det er f.eks. plass til ca. 15 mol vann i et glass 
+(og det er enklere å skrive dette enn å skrive at det er plass til \(9{,}03 \cdot 10^{24} \) vannmolekyler.)<br><br>
+
+Tallet \(6{,}02 \cdot 10^{23}\) kommer fra at vi har definert at 1 mol med karbon-12 skal ha massen 12 gram. 
+Dette er praktisk, særlig i kjemi, når vi gjør beregninger med tallene vi finner i periodesystemet.
+</div>
 
 </section>
 
-<section>
+
+
+
+
+
+
+
+
+<section id="del-3">
 <h2>Termodynamikkens 2. lov</h2>
 
 <p>
@@ -568,7 +289,13 @@ Litt filosofisk kan vi si at det er termofysikkens 2. lov som gjør at tiden gå
 
 
 
-<section>
+
+
+
+
+
+
+<section id="del-4">
 <h2>Trykk</h2>
 
 <p>Trykk \(P\) er kraft per areal:
@@ -596,9 +323,24 @@ og måles i Pa (pascal) som er det samme som \(\frac{\text{N}}{\text{m}^2}\).</p
 </div>
 </div>
 
+<div class="note">
+<strong>Merk:</strong>
+Grunnen til at pulten i eksempelet over ikke knekker sammen, er at det er et like stort lufttrykk fra alle kanter.
+</div>
+
 </section>
 
-<section>
+
+
+
+
+
+
+
+
+
+
+<section id="del-5">
 <h2>Den ideelle gassloven</h2>
 
 <p>Sammenhengen mellom gasstrykk \(P\), volum \(V\), antall mol av en gass \(n\) og temperatur \(T\) er gitt ved</p>
@@ -642,6 +384,31 @@ V_k = 0\text{,}93V_0 = 0\text{,}93 \text{ liter}
 
 </div>
 
+<div class="example">
+<h3>Eksempel</h3>
+
+<p>
+Vi skrur på korken på en tom 1,5 litersflaske og legger den ut i sola. Før vi la flaska ut i sola, var lufttrykket i flaska 1000 hPa og temperaturen var 20°C.   
+</p>
+
+<p>
+Etter en stund er temperaturen i flaska 40°C.
+  </p>
+
+<img src="tombrus.png" style="width: 30%;">
+
+<p>Hvor stort er lufttrykket i flaska nå?</p>
+
+<div class="solution">
+<p>Volumet \(V\) og antall mol med luft \(n\) er det samme, slik at vi får</p>
+\[
+\frac{PV}{P_0V_0} = \frac{nRT}{nRT_0} \;\; \xrightarrow{\text{ forkorter fellesfaktorer }} \;\;
+\frac{P}{P_0} = \frac{T}{T_0} \;\;\; \Rightarrow \;\;\; P = P_0 \cdot \frac{T}{T_0} = 1000 \text{ hPa} \cdot \frac{40 + 273}{20 + 273} = 1068 \text{ hPa}
+\]
+</div>
+
+</div>
+
 
 </section>
 
@@ -649,7 +416,7 @@ V_k = 0\text{,}93V_0 = 0\text{,}93 \text{ liter}
 
 
 
-<section>
+<section id="del-6">
 <h2>Varmekapasitet og faseoverganger</h2>
 
 <p>
@@ -732,12 +499,32 @@ V_k = 0\text{,}93V_0 = 0\text{,}93 \text{ liter}
 </div>
 
 <div class="note">
-<strong>Merk:</strong> Se på enhetene for å se om du skal gange eller dele.
+<strong>Merk:</strong>
+<ul>
+<li>Se på enhetene for å se om du skal gange eller dele.</li>
+<li>Når det er snakk om temperatur<em>endring</em> er celsius og kelvin det samme.</li>
+</ul>
 </div>
 
-<div class="note">
-<strong>Merk:</strong> Når det er snakk om temperatur<em>endring</em> er celsius og kelvin det samme.
+
+<div class="example">
+<h3>Eksempel</h3>
+<img src="mikro.png" style="width: 42%; display: block; margin: 0 auto;" alt="">
+<p style="margin-top: 1px;">5,0 dL (0,50 kg) vann varmes i en mikrobølgeovn i 90 s med en effekt på 1200 W.</p>
+<p>Vannet har temperatur på 10°C før det varmes.</p>
+<p>Hvor varmt blir vannet?</p>
+
+<div class="solution">
+
+Energien vannet får tilført (hvis virkningsgraden er 100 %) er
+\[1200\,\frac{\text{J}}{\text{s}} \cdot 90\,\text{s} = 108000 \text{ J}\]
+
+Temperaturendringen blir da
+\[ \frac{108000 \text{ J}}{4180 \; \frac{\text{J}}{\text{kg °C}} \cdot 0\text{,}50 \text{ kg} } = 52\text{°C} \] 
+Dermed får vannet en temperatur på 62°C.
 </div>
+</div>
+
 
 
 
@@ -846,37 +633,32 @@ Beskriv temperaturutviklingen.
 
 
 
-<section>
+<section id="del-7">
 <h2>Virkningsgrad</h2>
 
 <p>
-Virkningsgrad \(\eta \) sier hvor stor grad av energien vi bruker som blir brukt til det vi "vil" bruke den til; Hvor stor andel av energien som gjør en <em>virkning</em>.</p>
-
-<p>
-Definisjonen av virkningsgrad er
-\(
-\eta = \frac{P_{\text{nyttbar}}}{P_{\text{tilført}}}
-\).
-</p>
+<strong>Virkningsgrad:</strong> Andelen av energien som blir brukt til noe nyttig:
+\[  \eta = \frac{E_{\text{nyttig}}}{E_{\text{brukt}}} \]
+      </p>
 
 <div class="example">
 <h3>Eksempel</h3>
 <img src="mikro.png" style="width: 42%; display: block; margin: 0 auto;" alt="">
-<p style="margin-top: 1px;">2,0 dL vann varmes i en mikrobølgeovn i 90 s med en effekt på 1200 W.</p>
-<p>Temperaturen på vannet øker fra \(\text{4}^\circ\text{C}\) til \(\text{80}^\circ\text{C}\).</p>
+<p style="margin-top: 1px;">5,0 dL vann varmes i en mikrobølgeovn i 90 s med en effekt på 1200 W.</p>
+<p>Temperaturen på vannet øker fra \(\text{10}^\circ\text{C}\) til \(\text{40}^\circ\text{C}\).</p>
 <p>Hvor stor er virkningsgraden?</p>
 
 <div class="solution">
 
-Massen til vannet er \(0{,}20\text{ kg}\) og temperaturendringen er \(76^\circ\text{C}\), noe som tilsvarer energien
+Massen til vannet er \(0{,}50\text{ kg}\) og temperaturendringen er \(30^\circ\text{C}\), noe som tilsvarer energien
 \[
-0{,}20 \,\text{kg} \cdot 4180\,\frac{\text{J}}{\text{kg}\,^{\circ}\text{C}} \cdot 76\,^{\circ}\text{C} = 6{,}3536 \cdot 10^4 \text{ J}
+0{,}50 \,\text{kg} \cdot 4180\,\frac{\text{J}}{\text{kg}\,^{\circ}\text{C}} \cdot 30\,^{\circ}\text{C} = 62700 \text{ J}
 \]
 Energien mikro'en bruker er
-\[1200\,\frac{\text{J}}{\text{s}} \cdot 90\,\text{s} = 1{,}0800 \cdot 10^5 \text{ J}\]
+\[1200\,\frac{\text{J}}{\text{s}} \cdot 90\,\text{s} = 108000\text{ J}\]
 
 Virkningsgraden er dermed
-\[\eta = \frac{6{,}3536 \cdot 10^4}{1{,}08 \cdot 10^5} = 0{,}5883 \approx 60\,\text{%}\]
+\[\eta = \frac{62700 \text{ J}}{108000\text{ J}} = 0{,}58 = 58\,\text{%}\]
 </div>
 </div>
 
