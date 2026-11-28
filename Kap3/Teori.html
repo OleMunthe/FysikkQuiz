@@ -90,7 +90,7 @@
         <br>
         <li>Vi tegner en kraft som en pil, som kalles en <em>vektor</em>, som starter der kraften angriper legemet. Hvis vi har flere krefter, skal lengdene av vektorene vise størrelsesforholdet mellom kreftene.</li>
         <br>
-        <li>Måleenheten for kraft heter Newton, og er gitt ved \( \text{N} = \text{kg m/s}^2 \).</li>
+        <li>Måleenheten for kraft heter newton, og er gitt ved \( \text{N} = \text{kg m/s}^2 \).</li>
       </ul>
     </div>
 
@@ -112,7 +112,7 @@
 
   <p><strong>Tyngdekraft:</strong> \(G = mg\) <br>
   Tyngdekraften trekker alle ting mot sentrum av jorda.<br>
-  I fritt fall, uten luftmotstand, er tyngdekraften så stor at akselersjonen er lik tyngdeakselerasjonen \(g = 9\text{,}81 \text{ m/s}^2 \).<br>
+  I fritt fall, uten luftmotstand, er tyngdekraften så stor at akselerasjonen er lik tyngdeakselerasjonen \(g = 9\text{,}81 \text{ m/s}^2 \).<br>
   (Når ikke vi bruker kalkulator, bruker vi \(g \approx 10 \text{ m/s}^2\))
   </p>
 
@@ -129,7 +129,7 @@
 
       <p>Et eple med masse 0,500 kg henger i ro  fra en gren.</p>
 
-      <p>Tegn og beregn kreftene og motkreftene som virker på et eplet.</p>
+      <p>Tegn og beregn kreftene og motkreftene som virker på eplet.</p>
 
       <div class="solution">
       <img src="N3.png" alt="Krefter på eple" style="width: 60%;">
@@ -266,7 +266,7 @@
 
       <img src="friksjondytt2.png" alt="Krefter på en kasse som dyttes" style="width: 37%;">
 
-      <p>Bestem friksjonstallet mellom kassa og underlaget.</p>
+      <p>Bestem glidefriksjonstallet mellom kassa og underlaget.</p>
 
       <div class="solution">
       \[  R = \mu N \;\;\; \Rightarrow \;\;\; \mu = \frac{R}{N} = \frac{150 \text{ N}}{200 \text{ N}} = \frac{3}{4} = 0\text{,}75 \]
@@ -277,7 +277,7 @@
       <h3>Eksempel</h3>
 
       <p>
-      En bil akselerer med 7,5 m/s\(^2\) på et horisontalt underlag.</p>
+      	En bil akselererer med 7,5 m/s\(^2\) på et horisontalt underlag.</p>
 
       <img src="racera.png" alt="En bil som akselerer med 7,5m/s2" style="width: 67%;">
 
@@ -361,9 +361,9 @@
 
 <p>Luftmotstanden \(L\), kraften lufta bremser et legeme med, er med god tilnærming gitt ved</p>
 
-\[   L = k \cdot v^2 \text{ (når \(v\) > }3\text{ m/s)} \;\;\;\;\;,\;\;\;\;  L = k \cdot v \text{ (når \(v\) < }3\text{ m/s)} \]
+\[   L = k \cdot v^2  \;\;\;\;\;\text{ eller }\;\;\;\;  L = k \cdot v  \]
 
-<p>hvor \(k\) er en konstant som avhenger av formen og størrelsen til legemet.</p>
+<p>hvor \(k\) er en konstant som avhenger av formen og størrelsen til legemet. </p>
 
 <p>Luftmotstanden virker i motsatt retning av farten, og er større, jo større farten er.
   <br><br>
@@ -393,7 +393,7 @@ For å bestemme luftmotstandskoeffisienten \(k\) kan vi ta utgangspunkt i termin
 
       <div class="solution">
       <p>
-Når farten er konstant, gir Newtons 1. lov at luftmotstanden (oppover) må være like stor som tyndekraften (nedover), altså
+Når farten er konstant, gir Newtons 1. lov at luftmotstanden (oppover) må være like stor som tyngdekraften (nedover), altså
       </p>
       \[  L = G \;\; \Rightarrow \;\; k \cdot v^2 = mg \;\; \Rightarrow \;\; k = \frac{mg}{v^2} = \frac{15 \cdot 9\text{,}81}{5\text{,}0^2} \approx 5\text{,}89 \text{ kg/m} \]
       
@@ -408,6 +408,7 @@ Når farten er konstant, gir Newtons 1. lov at luftmotstanden (oppover) må vær
 <pre class="codebox"><code>from pylab import * # Importerer muligheten til å lage graf
 
 s, v, t = ..., ..., ... # Legg inn startverdier for strekning, fart og tid
+x, y = [ ], [ ]
 dt = 0.001
 
 while ...: # Legg inn betingelse for hvor lenge koden skal kjøres
@@ -436,12 +437,12 @@ plot(x, y) # Tegner graf
 
       <p>Massen til muffinsformen er 100 g.</p>
       
-      <p>Lag et uttrykk for luftmotstanden på muffinsformen.</p>
+      <p>Lag en modell for luftmotstanden på muffinsformen.</p>
 
       <div class="solution">
-        Farten er lav, så vi bruker \(L = k \cdot v\). <br><br>
+        Vi bruker modellen \(L = k \cdot v\). <br><br>
 
-        For å bestemme \(k\) bruker vi at muffinsformel etter ca. 0,60 s har fått en tilnærmet konstant fart, en såkalt <em>terminalfart</em> \(v_\text{T}\), som er gitt ved
+        For å bestemme \(k\) bruker vi at muffinsformen etter ca. 0,60 s har fått en tilnærmet konstant fart, en såkalt <em>terminalfart</em> \(v_\text{T}\), som er gitt ved
         \[ v_\text{T} = \frac{s}{t} = \frac{0\text{,}25 - 0\text{,}75}{0\text{,}80 - 0\text{,}60} = -2\text{,}5 \text{ m/s}\]
 
         Dette betyr at luftmotstanden er like stor som gravitasjonskraften når farten er 2,5 m/s, noe som gir

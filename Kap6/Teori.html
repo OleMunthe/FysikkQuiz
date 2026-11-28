@@ -42,9 +42,9 @@
   <br>
     <li>termodynamikkens 2. lov: \(\Delta S \geq 0\) hvor \(\Delta S \approx \frac{\Delta Q}{T}\)</li>
   <br>
-    <li>trykk: \(P = \frac{F}{A}\)</li>
+    <li>trykk: \(p = \frac{F}{A}\)</li>
   <br>
-    <li>den ideelle gassloven: \(PV = nRT\)</li>
+    <li>den ideelle gassloven: \(pV = nRT\)</li>
   <br>
     <li>spesifikk varmekapasitet og faseoverganger</li>
   <br>
@@ -169,7 +169,7 @@ E = \frac{3}{2}kT + kT = \frac{5}{2}k T
 
 <p>
 Antall molekyler i gassen er \(
-N = 2{,}0 \text{ mol} = 2{,}0 \cdot 6{,}02 \cdot 10^{23} \text{ stk.}
+n = 2{,}0 \text{ mol} = 2{,}0 \cdot 6{,}02 \cdot 10^{23} \text{ stk.}
 \)
 </p>
 
@@ -210,7 +210,7 @@ Dette er praktisk, særlig i kjemi, når vi gjør beregninger med tallene vi fin
 <h2>Termodynamikkens 2. lov</h2>
 
 <p>
-Termodynamikkens 2. lov sier at varme går fra et sted med høyere temperatur til et sted med lavere temperatur.
+Termodynamikkens 2. lov sier at varme spontant går fra et sted med høyere temperatur til et sted med lavere temperatur.
 </p>
   <img src="peis.png" style="width: 42%;">
 <p>
@@ -225,7 +225,7 @@ $$
         \Delta S \approx \frac{\Delta Q}{T}
 $$
 <p>
-Formelen for entropi bruker \(\approx\) fordi formelen strengt tatt bare er gyldig når det skjer en liten varmeoverføring \(\Delta Q\) 
+Formelen for entropi bruker \(\approx\) fordi formelen strengt tatt bare er gyldig når temperaturendringen er liten  
 (så ved større varmeoverføringer må vi dele opp utregningene i små steg).</p>
 
  <div class="example">
@@ -281,7 +281,7 @@ at nettoresultatet blir økt entropi i isbit-fryseskap-systemet.<br><br>
 <div class="note">
 <strong>Merk:</strong>
 De fleste lovene i fysikken skiller ikke mellom framover eller bakover i tid, men termofysikkens 2. lov er et unntak. 
-Litt filosofisk kan vi si at det er termofysikkens 2. lov som gjør at tiden går framover.
+Litt filosofisk kan vi si at det er termofysikkens 2. lov som gir tiden en retning.
 </div>
 
 </section>
@@ -298,10 +298,10 @@ Litt filosofisk kan vi si at det er termofysikkens 2. lov som gjør at tiden gå
 <section id="del-4">
 <h2>Trykk</h2>
 
-<p>Trykk \(P\) er kraft per areal:
+<p>Trykk \(p\) er kraft per areal:
 
 \(
-P = \frac{F}{A},
+p = \frac{F}{A},
 \)
 
 og måles i Pa (pascal) som er det samme som \(\frac{\text{N}}{\text{m}^2}\).</p>
@@ -316,7 +316,7 @@ og måles i Pa (pascal) som er det samme som \(\frac{\text{N}}{\text{m}^2}\).</p
 <p>Hvor stor masse tilsvarer kraften fra lufttrykket som presser pulten nedover?</p>
 
 <div class="solution">
-<p>\(F = P \cdot A = 101325 \cdot 1,0 = 101325 \text{ N}\), som tilsvarer
+<p>\(F = p \cdot A = 101325 \cdot 1,0 = 101325 \text{ N}\), som tilsvarer
 \(m = \frac{F}{g} \approx 10329 \text{ kg}\).
 </p>
 <img src="10Tonn.png" style="width: 42%;">
@@ -343,17 +343,17 @@ Grunnen til at pulten i eksempelet over ikke knekker sammen, er at det er et lik
 <section id="del-5">
 <h2>Den ideelle gassloven</h2>
 
-<p>Sammenhengen mellom gasstrykk \(P\), volum \(V\), antall mol av en gass \(n\) og temperatur \(T\) er gitt ved</p>
+<p>Sammenhengen mellom gasstrykk \(p\), volum \(V\), antall mol av en gass \(n\) og temperatur \(T\) er gitt ved</p>
 
 \[
-PV = nRT
+pV = nRT
 \]
 
 <p>hvor \(R = 8\text{,}314 \text{ m}^3\text{Pa}/\text{mol}\,\text{K}\) er en konstant.</p>
 
 <div class="note">
 <strong>Merk:</strong> Den ideelle gassloven er en "ca.-lov"; Den gjelder med god tilnærming hvis ikke det er for ekstreme forhold
-(den er ikke særlig nøyaktig hvis det f.eks. er veldig varmt eller veldig høyt trykk).
+(den er ikke særlig nøyaktig hvis det f.eks. er lav temperatur eller veldig høyt trykk).
 </div>
 
 
@@ -372,7 +372,7 @@ Vi plasserer den i et kjøleskap med temperatur 4,0 °C.
 <div class="solution">
 <p>Vi antar at lufttrykket er det samme. Den ideelle gassloven gir da</p>
 \[
-\frac{PV_k}{PV_0} = \frac{nRT_k}{nRT_0} \;\; \xrightarrow{\text{ forkorter fellesfaktorer }} \;\;
+\frac{pV_k}{pV_0} = \frac{nRT_k}{nRT_0} \;\; \xrightarrow{\text{ forkorter fellesfaktorer }} \;\;
 \frac{V_k}{V_0} = \frac{T_k}{T_0} = \frac{277}{298} = 0\text{,}93
 \]
 <p>Volumet blir dermed
@@ -402,8 +402,8 @@ Etter en stund er temperaturen i flaska 40°C.
 <div class="solution">
 <p>Volumet \(V\) og antall mol med luft \(n\) er det samme, slik at vi får</p>
 \[
-\frac{PV}{P_0V_0} = \frac{nRT}{nRT_0} \;\; \xrightarrow{\text{ forkorter fellesfaktorer }} \;\;
-\frac{P}{P_0} = \frac{T}{T_0} \;\;\; \Rightarrow \;\;\; P = P_0 \cdot \frac{T}{T_0} = 1000 \text{ hPa} \cdot \frac{40 + 273}{20 + 273} = 1068 \text{ hPa}
+\frac{pV}{p_0V_0} = \frac{nRT}{nRT_0} \;\; \xrightarrow{\text{ forkorter fellesfaktorer }} \;\;
+\frac{p}{p_0} = \frac{T}{T_0} \;\;\; \Rightarrow \;\;\; p = p_0 \cdot \frac{T}{T_0} = 1000 \text{ hPa} \cdot \frac{40 + 273}{20 + 273} = 1068 \text{ hPa}
 \]
 </div>
 
@@ -511,7 +511,7 @@ Etter en stund er temperaturen i flaska 40°C.
 <h3>Eksempel</h3>
 <img src="mikro.png" style="width: 42%; display: block; margin: 0 auto;" alt="">
 <p style="margin-top: 1px;">5,0 dL (0,50 kg) vann varmes i en mikrobølgeovn i 90 s med en effekt på 1200 W.</p>
-<p>Vannet har temperatur på 10°C før det varmes.</p>
+<p>Vannet har temperatur på 10 °C før det varmes.</p>
 <p>Hvor varmt blir vannet?</p>
 
 <div class="solution">
@@ -608,7 +608,7 @@ Beskriv temperaturutviklingen.
 \[
 \text{Energi: } 334\,000\,\frac{\text{J}}{\text{kg}} \cdot 1\text{,}0\,\text{kg} = 3\text{,}34 \cdot 10^{5}\,\text{J}
 \;\; \rightarrow \;\;
-\text{Tid: } \frac{3\text{,}34 \cdot 10^4\,\text{J}}{1000 \text{ J/s}}
+\text{Tid: } \frac{3\text{,}34 \cdot 10^5\,\text{J}}{1000 \text{ J/s}}
 = 334\,\text{s}
 \]
 
