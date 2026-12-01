@@ -6,6 +6,7 @@
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 <link rel="stylesheet" href="styleTeori.css">
+<link rel="stylesheet" href="planck-kurve.css">
 </head>
 
 <body>
@@ -265,14 +266,79 @@ I supernovaeksplosjoner tilføres det energi fra gravitasjonskraften, slik at gr
 og sender ut stråling som bare avhenger av temperaturen. Strålingen fra et svart legeme beskrives av en <strong>Planck-kurve</strong>.
 </p>
 
-<p>Stjerner stråler omtrent som et svart legeme. Bildet nedenfor viser Planck-kurven til et legeme med samme temperatur som sola. Regnbuen som er tegnet inn viser bølgelengdene til
+<p>Stjerner stråler omtrent som et svart legeme. Simuleringen nedenfor viser Planck-kurven for ulike temperaturer (sola sin temperatur er omtrent 5800 K). 
+  Regnbuen som er tegnet inn viser bølgelengdene til
   det synlige lyset.</p>
 
-<img src="sola.png" style="width: 50%;">
+<div id="planck-kurve">
+
+    <div class="pk-kontroller">
+
+        <label for="pkTemperatur">
+            Temperatur:
+            <strong>
+                <span id="pkTemperaturVerdi">5800</span> K
+            </strong>
+        </label>
+
+        <input type="range"
+               id="pkTemperatur"
+               min="1000"
+               max="10000"
+               step="100"
+               value="5800">
+
+<label for="pkSkala">
+    Skalering av y-aksen
+</label>
+
+<input type="range"
+       id="pkSkala"
+       min="11"
+       max="15.2"
+       step="0.01"
+       value="14">
+        
+        <div class="pk-bolgelengde">
+
+            <span>
+                λ<sub>maks</sub> =
+            </span>
+
+            <span id="pkLambdaMaks"></span> nm
+
+        </div>
+
+    </div>
+
+    <div class="pk-grafikk">
+
+        <canvas id="pkCanvas"
+                width="1200"
+                height="800"></canvas>
+
+    </div>
+
+</div>
+
+<script src="planck-kurve.js" defer></script>
 
 <div class="note">
 <strong>Merk:</strong>  <br>\(x\)-aksen viser bølgelengden til strålingen (lyset) som sendes ut. 
 <br>\(y\)-aksen viser hvor mye energi som sendes ut fra 1 m\(^2\) per sekund av hver bølgelengde.<br><br>
+</div>
+
+    <div class="videobox no-print">
+    <h3>Video: Stefan-Boltzmann lov og Wiens lov</h3>
+    Videoen forklarer Stefan-Boltzmann lov og Wiens lov, som er to lover som gjelder for svarte legemer.
+    <iframe
+        src="https://www.youtube.com/embed/JWM4DlMFI9s?si=RUHpGBr51s7Nzhlg"
+        title="Stefan-Boltzmann lov og Wiens lov"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
 </div>
 
 
@@ -292,15 +358,18 @@ hvor \(\sigma = 5\text{,}67 \cdot 10^{-8} \text{W/m}^2\text{K}^4\) er en konstan
 <li>kaldere legemer har lavere topp, som er lengre mot høyre</li>
 </ul>
 
+
+
 <h2></h2>
 <p>
 Betelgeuse, en av de mest synlige stjernene på nattehimmelen, er en rød superkjempe omtrent 500 lysår unna jorda. Vi kan se den til venstre, over Orions belte.
 Bildet er hentet fra <a href="https://commons.wikimedia.org/wiki/Special:Redirect/page/87447307">Wikipedia</a>, H. Raab/Vesta.
 </p>
 <img src="Betel.png" style="width: 30%;">
-<p>Figuren nedenfor viser Planck-kurven til sola sammen med Planck-kurven til stjernen Betelgeuse.</p>
+<p>Figuren nedenfor viser Planck-kurven til sola sammen med Planck-kurven til stjernen Betelgeuse. 
+  Vi ser at Betelgeuse sender ut mer stråling til høyre i det synlige spekteret; Den ser derfor mer rød/oransje ut enn sola.</p>
 
-<img src="SolBetel.png" style="width: 50%;">
+<img src="SolBetel2.png" style="width: 50%;">
 
 
 <div class="example">
@@ -375,6 +444,18 @@ Betelgeuse har altså omtrent \(9 \cdot 10^4\) ganger høyere effekt enn sola.<b
 
 <section id="del-3">
 <h2>Strålingen fra sola på jorda</h2>
+
+    <div class="videobox no-print">
+    <h3>Video: Strålingingen fra sola på jorda</h3>
+    <iframe
+        src="https://www.youtube.com/embed/ItrLo-560Wk?si=TW1ti5W1yS79p2SI"
+        title="Stråling fra sola"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
 
 <div class="example">
 <h3>Eksempel</h3>

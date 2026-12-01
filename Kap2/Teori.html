@@ -6,6 +6,7 @@
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 <link rel="stylesheet" href="styleTeori.css">
+<link rel="stylesheet" href="vertikalt-kast.css">
 </head>
 
 <body>
@@ -195,6 +196,109 @@ Jorda er ikke en perfekt kule med homogen massefordeling, så egentlig er ikke t
 Likevel bruker vi \(9\text{,}81 \text{ m/s}^2\) som en standard, eller \(10 \text{ m/s}^2\) når vi ikke har kalkulator.
 </div>
 
+      <p>Simuleringen nedenfor viser et vertikalt kast med ulike verdier for starthøyde og startfart. 
+        For å beregne ballbanen bruker simuleringen de to første bevegelseslikningene.</p>
+
+<div id="vertikalt-kast">
+
+    <div class="vk-kontroller">
+
+        <!-- Startfart -->
+
+        <label for="vkFart">
+            Vertikal startfart:
+            <br>
+            <strong>
+                <i>v</i><sub>0</sub> =
+                <span id="vkFartVerdi">7</span> m/s
+            </strong>
+        </label>
+
+        <input type="range"
+               id="vkFart"
+               min="0"
+               max="10"
+               step="0.5"
+               value="7">
+
+        <!-- Starthøyde -->
+
+        <label for="vkHoyde">
+            Starthøyde:
+            <br>
+            <strong>
+                <i>h</i><sub>0</sub> =
+                <span id="vkHoydeVerdi">2</span> m
+            </strong>
+        </label>
+
+        <input type="range"
+               id="vkHoyde"
+               min="0"
+               max="5"
+               step="0.1"
+               value="2">
+
+        <!-- Knapper -->
+
+        <button type="button" id="vkKast">
+            Kast ball
+        </button>
+
+        <button type="button" id="vkNullstill">
+            Nullstill
+        </button>
+
+        <!-- Momentanverdier -->
+
+        <div class="vk-verdier">
+
+            <div>
+                <i>t</i> =
+                <span id="vkTid">0,00</span> s
+            </div>
+
+            <div>
+                <i>y</i> =
+                <span id="vkPosisjon">2,00</span> m
+            </div>
+
+            <div>
+                <i>v</i><sub>y</sub> =
+                <span id="vkMomentanfart">7,00</span> m/s
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="vk-grafikk">
+
+        <canvas id="vkCanvas"
+                width="800"
+                height="1000"></canvas>
+
+    </div>
+
+</div>
+
+<script src="vertikalt-kast.js" defer></script>
+
+      <div class="example">
+        <h3>Eksempel</h3>
+        En stein kastes vertikalt oppover med en startfart 10 m/s fra en høyde 1,0 meter over bakken.
+        <figure>
+          <img src="stein.png" alt="Fritt fall" style="width: 24%;">
+        </figure>
+        Bestem hvor høyt steinen kommer.
+        <div class="solution">
+          Steinen er på sitt høyeste når farten er null,
+          \[ v = v_0 + at \;\;\; \Rightarrow \;\;\; t = \frac{-v_0}{a} = \frac{-10 \text{ m/s}}{-10 \text{ m/s}^2} = 1\text{,}0 \text{ s} \]
+          Høyden er da 
+          \[  y = h_0 + v_0 \cdot t + \frac{1}{2} a\cdot t^2 = 1\text{,}0 + 10 \cdot 1\text{,}0 + \frac{1}{2} \cdot (-10) \cdot 1\text{,}0^2 = 6\text{,}0 \text{ m} \]
+        </div>
+      </div>
+
 
 
 
@@ -230,6 +334,10 @@ Likevel bruker vi \(9\text{,}81 \text{ m/s}^2\) som en standard, eller \(10 \tex
           \]
         </div>
       </div>
+
+
+
+
     </section>
 
 
@@ -266,6 +374,20 @@ Likevel bruker vi \(9\text{,}81 \text{ m/s}^2\) som en standard, eller \(10 \tex
         Hvilket av de to uttrykkene over vi skal bruke, avhenger av formen og farten til
         det som faller.
       </p>
+
+
+<div class="videobox no-print">
+    <h3>Video: Numerisk beregning med luftmotstand</h3>
+
+    <iframe
+        src="https://www.youtube.com/embed/yIl_ch3T5wo?si=GvKTlAOMz9k8sGJD"
+        title="Numerisk beregning med luftmotstand"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
 
       <p>
         Programmet nedenfor beregner tiden det tar å falle fra 5-meteren i svømmehallen

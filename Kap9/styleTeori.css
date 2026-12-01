@@ -280,6 +280,44 @@
 }
 
 
+/* ---------- VIDEO ---------- */
+
+.videobox {
+    background-color: #eff6ff;
+    border-left: 6px solid #3b82f6;
+    padding: 1.2em 1.5em;
+    margin: 2em 0;
+    border-radius: 10px;
+}
+
+.videobox h3 {
+    margin-top: 0;
+    color: #1e40af;
+}
+
+.videobox h3::before {
+    content: "🎬 ";
+}
+
+.videobox iframe {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 8px;
+    margin: 1em auto 0;
+}
+
+/* Skjul innhold ved PDF-utskrift */
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+}
+
+
 /* ===========================
    PDF / Utskrift
    =========================== */

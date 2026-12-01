@@ -6,6 +6,7 @@
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 <link rel="stylesheet" href="styleTeori.css">
+<link rel="stylesheet" href="fri-partikkel.css">
 </head>
 
 <body>
@@ -152,6 +153,20 @@ Utover 1900-tallet fant vi ut mer og mer om hvordan atomene er bygd opp. Blant a
 
 <section id="del-2">
 <h2>Elementærpartikler og krefter</h2>  
+
+    <div class="videobox no-print">
+    <h3>Video: Atomfysikk</h3>
+    Videoen forklarer dagens atommodell, og det som er mest sentralt i Fysikk 1; Nemlig fisjon og fusjon. Fisjon og fusjon forklares grundigere i kapittelet <em>Stråling og stjerner</em>.
+    <iframe
+        src="https://www.youtube.com/embed/Q2Ylxq0skvo?si=ZILp6UKHY0-4PUDw"
+        title="Atomfysikk"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
 <p>
 I naturen er det tre  elementærpartikler som bygger opp all den vanlige materien rundt oss:
 <ul>
@@ -205,6 +220,10 @@ Den sterke kjernekraften har stor betydning for energien som frigjøres i slike 
 <img src="fisjon.png" style="width: 42%;">
 
 <p>
+I kapittelet <em>Stråling og  stjerner</em> ser vi på hvordan vi kan gjøre beregninger av hvor mye energi som frigjøres i fusjon- og fisjonsprosesser.
+</p>
+
+<p>
 Det er også mulig at kvarker forvandles til andre kvarker. Det er den <strong>svake kjernekraften</strong> som får dette til å skje.
 </p>
 <img src="Nhenfall.png" style="width: 42%;">
@@ -235,32 +254,60 @@ som sier at et elektron ikke kan oppstå uten at det også dannes et positron (a
 <h2>Bohrs atommodell og fotoner</h2>
 
 <p>
-Bohrs atommodell gjelder egentlig bare for hydrogenatomet, men andre atomer har lignende egenskaper. Vi kan derfor ha i bakhodet at det vi beskriver her, mer eller mindre også gjelder andre atomer.
-</p>
-
-<p>I Bohrs atommodell tenker vi oss at elektronene går i bane rundt atomkjernen, omtrent slik planetene går i bane rundt sola.
-Banene er <em>kvantiserte</em>, noe som betyr at elektronene bare kan bevege seg i bestemte baner med bestemte energier.
-</p>
-
-<img src="Bohr.png" style="width: 30%;">
-
-<p>
-For å gå opp i energinivå (<strong>eksitere</strong>) kan elektronet absorbere en lyspartikkel. 
-Når elektronet går til et lavere energinivå (<strong>deeksiterer</strong>), sendes det ut en lyspartikkel. 
-</p>
-
-<img src="eksDeek.png" style="width: 52%;">
-
-<p>
 <strong>Fotoner</strong>: Lyspartikler kalles <em>fotoner</em>, og kan betraktes som små "bølgepakker", som både kan oppføre seg som en bølge, og som en partikkel.
 Denne blandingen av å være en bølge og en partikkel, kalles <em>bølge-partikkel-dualiteten</em>.
 </p>
 
-<img src="Bølgepakke.png" style="width: 42%;">
-
 <p>
 Egenskapene til et foton er bestemt av bølgelengden \(\lambda\), som er avstanden mellom bølgetoppene, og frekvensen \(f\), som er antall svingninger bølgen gjør per sekund.
 </p>
+
+
+<div class="fri-partikkel-simulering" data-versjon="enkel">
+
+    <div class="fri-oppsett">
+
+        <div class="fri-kontroller">
+
+            <label>
+                Bølgelengde:
+                <strong>
+                    \(\lambda =\)
+                    <span class="fri-lambda-verdi">550</span> nm
+                </strong>
+            </label>
+
+            <input
+                class="fri-lambda"
+                type="range"
+                min="400"
+                max="700"
+                step="10"
+                value="550"
+                aria-label="Bølgelengde, forenklet versjon"
+            >
+
+            <div class="fri-frekvens">
+                Frekvens:
+                <span class="fri-frekvens-verdi"></span>
+            </div>
+
+        </div>
+
+        <div class="fri-grafikk">
+            <canvas
+                class="fri-canvas"
+                width="840"
+                height="360"
+                aria-label="Gaussisk bølgepakke uten koordinatakser"
+            ></canvas>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="fri-partikkel.js" defer></script>
 
 <p>
 Sammenhengen mellom energien \(E\), bølgelengden \(\lambda\) og frekvensen \(f\) til et foton er
@@ -287,6 +334,36 @@ og lys med lengre bølgelengde har for lite energi til at øynene våre oppfatte
 <div class="note">
 <strong>Merk:</strong> Vi bruker enheten nm på bølgelengden. Dette står for nanometer, hvor nano er \(10^{-9} \).
 </div>
+
+<div class="videobox no-print">
+    <h3>Video: Bohrs atommodell</h3>
+
+    <iframe
+        src="https://www.youtube.com/embed/HApcN-7dbp0?si=YwSxNYGGxazuKagq"
+        title="Bohrs atommmodell"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
+<p>
+Bohrs atommodell gjelder egentlig bare for hydrogenatomet, men andre atomer har lignende egenskaper. Vi kan derfor ha i bakhodet at det vi beskriver her, mer eller mindre også gjelder andre atomer.
+</p>
+
+<p>I Bohrs atommodell tenker vi oss at elektronene går i bane rundt atomkjernen, omtrent slik planetene går i bane rundt sola.
+Banene er <em>kvantiserte</em>, noe som betyr at elektronene bare kan bevege seg i bestemte baner med bestemte energier.
+</p>
+
+<img src="Bohr.png" style="width: 30%;">
+
+<p>
+For å gå opp i energinivå (<strong>eksitere</strong>) kan elektronet absorbere en lyspartikkel. 
+Når elektronet går til et lavere energinivå (<strong>deeksiterer</strong>), sendes det ut en lyspartikkel. 
+</p>
+
+<img src="eksDeek.png" style="width: 52%;">
 
 
 

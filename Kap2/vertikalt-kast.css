@@ -1,0 +1,110 @@
+#vertikalt-kast {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    max-width: 850px;
+    margin: 0 auto;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* Kontroller */
+
+#vertikalt-kast .vk-kontroller {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex: 0 0 210px;
+    gap: 10px;
+}
+
+#vertikalt-kast label {
+    display: block;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#vertikalt-kast input[type="range"] {
+    width: 190px;
+    margin: 0 0 12px;
+    cursor: pointer;
+}
+
+
+/* Knapper */
+
+#vertikalt-kast button {
+    width: 130px;
+    padding: 8px 12px;
+
+    font-size: 15px;
+
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+
+    background: #f1f5f9;
+    color: #334155;
+
+    cursor: pointer;
+}
+
+#vertikalt-kast button:hover {
+    background: #e2e8f0;
+}
+
+
+/* Momentanverdier */
+
+#vertikalt-kast .vk-verdier {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    margin-top: 15px;
+
+    font-family: "Cambria Math", Georgia, serif;
+    font-size: 18px;
+    color: #334155;
+}
+
+
+/* Grafikk */
+
+#vertikalt-kast .vk-grafikk {
+    flex: 1;
+    min-width: 0;
+}
+
+#vertikalt-kast canvas {
+    display: block;
+
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+
+    background: white;
+}
+
+
+/* Mobilvisning */
+
+@media (max-width: 650px) {
+
+    #vertikalt-kast {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    #vertikalt-kast .vk-kontroller {
+        flex: none;
+        width: 100%;
+    }
+
+    #vertikalt-kast .vk-grafikk {
+        width: 100%;
+    }
+}

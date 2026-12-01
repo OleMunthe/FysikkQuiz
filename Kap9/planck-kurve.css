@@ -1,0 +1,81 @@
+#planck-kurve {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    max-width: 1000px;
+    margin: 0 auto;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* Kontroller */
+
+#planck-kurve .pk-kontroller {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex: 0 0 210px;
+    gap: 12px;
+}
+
+#planck-kurve label {
+    display: block;
+    font-size: 16px;
+}
+
+#planck-kurve input[type="range"] {
+    width: 190px;
+    margin: 0 0 15px;
+    cursor: pointer;
+}
+
+
+/* Toppbølgelengde */
+
+#planck-kurve .pk-bolgelengde {
+    font-family: "Cambria Math", Georgia, serif;
+    font-size: 19px;
+    color: #334155;
+}
+
+
+/* Grafikk */
+
+#planck-kurve .pk-grafikk {
+    flex: 1;
+    min-width: 0;
+}
+
+#planck-kurve canvas {
+    display: block;
+
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+
+    background: white;
+}
+
+
+/* Mobilvisning */
+
+@media (max-width: 650px) {
+
+    #planck-kurve {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    #planck-kurve .pk-kontroller {
+        flex: none;
+        width: 100%;
+    }
+
+    #planck-kurve .pk-grafikk {
+        width: 100%;
+    }
+}
