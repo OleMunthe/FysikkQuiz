@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Termofysikk</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+            <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+            <strong>Innhold</strong>
+            <a href="#del-1">Varme og temperatur</a>
+            <a href="#del-2">Termodynamikkens 1. og 2. lov</a>
+            <a href="#del-3">Trykk og den ideelle gassloven</a>
+            <a href="#del-4">Varmekapasitet og faseoverganger (og virkningsgrad)</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Termofysikk</h1>
+
+            <section id="del-1">
+                <h2>Varme og temperatur</h2>
+
+                <article class="exercise" id="oppgave-1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="Skala.png" alt="Illustrasjon til oppgaveteksten." style="width: 67%;">
+                    </figure>
+                    <p>Illustrasjonen over viser sammenhengen mellom grader kelvin og grader celsius.</p>
+                    <p>Ta blant annet utgangspunkt i illustrasjonen for å forklare fordeler og ulemper ved å måle grader i kelvin kontra celsius.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>F.eks.: Temperatur \(T\) målt i kelvin er et mål på den gjennomsnittlige kinetiske energien \(E_k\) til luftpartiklene; \(E_k=\frac32 kT\), noe som er praktisk i fysikk, siden vi ofte er gjør beregninger relatert til energi. Temperatur målt i celsius er en forskyvning av denne skalaen, som er tilpasset til at vann fryser ved \(0\,{}^\circ\mathrm C\) og koker ved \(100\,{}^\circ\mathrm C\) (under vanlig lufttrykk), noe som kan være en fordel, siden fryse- og kokepunktet til vann er viktig i mange situasjoner.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Hovedbestanddelen i luft er nitrogengass \(\mathrm{N}_2\). Hvert nitrogenmolekyl har masse \(4\text{,}65\cdot 10^{-26}\,\mathrm{kg}\).</p>
+                    <p>Energien til hver partikkel er</p>
+                    <div class="display-math">\[E_k=\frac32 kT+kT\]</div>
+                    <p>hvor \(k=1\text{,}38\cdot10^{-23}\,\mathrm{J/K}\).</p>
+                    <p>Det første leddet i formelen over kommer av energien partiklene har fordi de har fart, og det andre leddet kommer av rotasjonsenergi.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem farten til nitrogengassen når temperaturen er \(25\,{}^\circ\mathrm{C}\).</div>
+                    <p>I et klasserom er det \(4\text{,}0\cdot10^{27}\) luftpartikler.</p>
+                    <div class="subtask"><strong>b)</strong> Hvor mye energi er det i lufta hvis temperaturen er \(25\,{}^\circ\mathrm{C}\)?</div>
+                    <div class="subtask"><strong>c)</strong> Hvor mye varme må vi tilføre hvis vi skal heve temperaturen til \(30\,{}^\circ\mathrm{C}\)?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(515\,\mathrm{m/s}\) (NB: Dette er gjennomsnittsfarten.)
+                                &emsp; <strong>b)</strong> \(E_k=4\text{,}11\cdot10^7\,\mathrm J\)
+                                &emsp; <strong>c)</strong> \(\Delta E_k=6\text{,}9\cdot10^5\,\mathrm J\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                               <article class="exercise" id="oppgave-4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="peis.png" alt="Illustrasjon til oppgaveteksten." style="width: 42%;">
+                    </figure>
+                    <p>Bruk blant annet begrepene varme og temperatur for å beskrive illustrasjonen over.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Varme (energi) går fra peisen til rommet, slik at luftmolekylenes kinetiske energi (temperatur) øker.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="VarmeTemperaturFEIL.png" alt="Illustrasjon til oppgaveteksten." style="width: 42%;">
+                    </figure>
+                    <p>Bildet over viser en avisoverskrift. Journalisten som har lagd overskriften trenger åpenbart hjelp til å formulere seg riktig.</p>
+                    <p>Hjelp journalisten; Forklar hva som er feil med hvordan journalisten bruker begrepet «varme», og lag en passende overskrift til saken med riktig bruk av begreper.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>«Varme» er energi som overføres på grunn av en temperaturforskjell, spontant fra et sted med høyere temperatur til et sted med lavere temperatur. Det er ikke det som menes her!</p>
+                            <p>Journalisten mener at antall grader celsius var mer enn dobbelt så mange i fjor sammenlignet med i år.</p>
+                            <p>Siden temperatur målt i KELVIN gir et mål på energien til luftmolekylene, er det feil/upresist å si temperaturen var mer enn dobbelt så høy. Det blir misvisende å snakke om forhold når vi bruker celsius, så journalisten bør heller si noe om differansen, f.eks. «Her var det mer enn \(15\,{}^\circ\mathrm C\) høyere temperatur for et år siden»</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                      <article class="exercise" id="kaldt">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Begrepet <em>kulde</em> har ikke en ordentlig vitenskapelig definisjon.</p>
+
+                    <p>Bruk fysikkfaglige begreper til å si "Det er kaldt ute i dag".</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>F.eks.: Temperaturen ute er lav idag.</p>
+                        </div>
+                    </details>
+                </article>
+
+ 
+
+            </section>
+
+            <section id="del-2">
+                <h2>Termodynamikkens 1. og 2. lov</h2>
+
+                <article class="exercise" id="oppgave-5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="TD1L1.png" alt="Illustrasjon til oppgaveteksten." style="width: 30%;">
+                    </figure>
+                    <p>En gass er lukket inne i lufttett beholder. Et stempel/lokk kan bevege seg opp og ned. Se figur.</p>
+                    <p>Et stearinlys plasseres under beholderen.</p>
+                    <p>Varmen som tilføres er \(20\,\mathrm{J}\) og arbeidet gassen gjør på stempelet er \(12\,\mathrm{J}\).</p>
+                    <div class="subtask"><strong>a)</strong> Hvor mye øker den indre energien i gassen?</div>
+                    <div class="subtask"><strong>b)</strong> Hvor mye ville den indre energien økt hvis vi hadde dyttet stempelet nedover, slik at det ble gjort et arbeid \(12\,\mathrm{J}\) på gassen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(8\,\mathrm J\) &emsp; <strong>b)</strong> \(32\,\mathrm J\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="TD1.png" alt="Illustrasjon til oppgaveteksten." style="width: 35%;">
+                    </figure>
+                    <p>Et lukket kammer med luft komprimeres raskt. Se figur</p>
+                    <p>Prosessen skjer så raskt at det ikke rekker å skje noen varmeutveksling med omgivelsene før stempelet er trykt inn.</p>
+                    <p>Forklar at temperaturen øker.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\[\Delta U=Q+W\leftarrow Q=0\text{ og }W&gt;0\Rightarrow\Delta U&gt;0\]</p>
+                            <p>altså økt indre energi (temp.)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="TD2L.png" alt="Illustrasjon til oppgaveteksten." style="width: 52%;">
+                    </figure>
+                    <p>Hvilken lov illustrerer bildet over? Hva sier denne loven?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Termofysikkens 2. lov. Varme går spontant til et kaldere sted (fra lufta til isbiten).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="peis.png" alt="Illustrasjon til oppgaveteksten." style="width: 42%;">
+                    </figure>
+                    <div class="subtask"><strong>a)</strong> Hvilken lov sier at det går varme fra peisen til rommet, og ikke omvendt?</div>
+                    <p>Peisen har temperatur \(500\,{}^\circ\mathrm{C}\) og rommet har temperatur \(25\,{}^\circ\mathrm{C}\).</p>
+                    <div class="subtask"><strong>b)</strong> Hvor mye endres entropien når \(1\text{,}0\,\mathrm{J}\) med varme går fra peisen til rommet?</div>
+                    <div class="subtask"><strong>c)</strong> Forklar, med utgangspunkt i utregningen i b), at følgende 2 utsagn betyr det samme:</div>
+                    <ol>
+                        <li>Varme går spontant fra et sted \(A\) til et sted \(B\), hvis \(A\) har høyere temperatur enn \(B\).</li>
+                        <li>I spontane prosesser øker entropien.</li>
+                    </ol>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> Termofysikkens 2. lov &emsp; <strong>b)</strong> \(0\text{,}0021\,\mathrm{J/K}\) 
+                                &emsp; <strong>c)</strong> \(\Delta S = \frac{-\Delta Q}{T_{\text{høy}}} + \frac{\Delta Q}{T_{\text{lav}}} < 0\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-3">
+                <h2>Trykk og den ideelle gassloven</h2>
+
+                <article class="exercise" id="oppgave-9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="Ballong.png" alt="Illustrasjon til oppgaveteksten." style="width: 30%;">
+                    </figure>
+                    <p>En ballong har volum \(1\text{,}0\,\mathrm{liter}\) når den er i romtemperatur på \(25\,{}^\circ\mathrm{C}\). Ballongen legges i kjøleskapet.</p>
+                    <div class="subtask"><strong>a)</strong> Bruk en av termofysikkens lover til å begrunne at temperaturen til lufta i ballongen etter en stund blir \(4\text{,}0\,{}^\circ\mathrm{C}\).</div>
+                    <p>Anta at ballongene ikke lekker luft, og at lufttrykket er det samme i kjøleskapet som på utsiden.</p>
+                    <div class="subtask"><strong>b)</strong> Bestem volumet ballongen får i kjøleskapet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> Termofysikkens 2. lov…  &emsp; <strong>b)</strong> \(0\text{,}93\,\mathrm{liter}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="tombrus.png" alt="Illustrasjon til oppgaveteksten." style="width: 24%;">
+                    </figure>
+                    <p>En tom \(1\text{,}5\)-liters flaske ligger ute i sola.</p>
+                    <p>Da den ble lagt der var luftrykket i flaska \(1000\,\mathrm{hPa}\), og temperaturen i flaska var \(20\,{}^\circ\mathrm{C}\).</p>
+                    <p>Etter en stund er temperaturen i flaska \(50\,{}^\circ\mathrm{C}\).</p>
+                    <p>Hva er da lufttrykket i flaska?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(1102\,\mathrm{hPa}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Volumet av et klasserom er \(145\,\mathrm{m^3}\), lufttrykket er \(1\text{,}0\cdot 10^{5}\,\mathrm{Pa}\) og det er \(6000\,\mathrm{mol}\) med luftmolekyler i rommet.</p>
+                    <div class="subtask"><strong>a)</strong> Bruk den ideelle gassloven for å regne ut temperaturen i klasserommet.</div>
+                    <p>Klasserommet varmes opp til en temperatur på \(25\,{}^\circ\mathrm{C}\).</p>
+                    <div class="subtask"><strong>b)</strong> Hva blir da lufttrykket i klasserommet hvis antall mol med luftmolekyler ikke endres?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(T=\frac{pV}{nR}=291\,\mathrm K=18\,{}^\circ\mathrm C\) &emsp; <strong>b)</strong> \(p=\frac{nRT}{V}=1\text{,}03\cdot10^5\,\mathrm{Pa}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="adia2.png" alt="Illustrasjon til oppgaveteksten." style="width: 30%;">
+                    </figure>
+                    <p>Et lukket kammer med luft komprimeres raskt. Se figur</p>
+                    <p>Bruk både termofysikkens 1. lov og den ideelle gassloven for å beskrive hvordan trykket og temperaturen kan endre seg.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\Delta U=W+Q=W&gt;0\) → \(\Delta U\) øker (temperaturen \(T\) øker)</p>
+                            <p>\(pV=nRT\) gir at \(p\) øker både fordi \(T\) øker, og fordi \(V\) avtar</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="adia.png" alt="Illustrasjon til oppgaveteksten." style="width: 30%;">
+                    </figure>
+                    <p>Et lukket kammer med luft utvides raskt. Se figur</p>
+                    <p>Bruk både termofysikkens 1. lov og den ideelle gassloven for å beskrive hvordan trykket og temperaturen kan endre seg.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\Delta U=W+Q=W&lt;0\) → \(\Delta U\) minker (temperaturen \(T\) minker)</p>
+                            <p>\(pV=nRT\) gir at \(p\) minker både fordi \(T\) minker, og fordi \(V\) øker</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Lufttrykket ved havoverflaten er omtrent \(100\,000\,\mathrm{Pa}\).</p>
+                    <figure>
+                        <img src="10Tonn.png" alt="Illustrasjon til oppgaveteksten." style="width: 30%;">
+                    </figure>
+                    <p>Et vanlig, lite bord har overflateareal \(1\text{,}0\,\mathrm{m^2}\).</p>
+                    <div class="subtask"><strong>a)</strong> Forklar at lufttrykket på pulten tilsvarer en masse på omtrent \(10\,\mathrm{tonn}\).</div>
+                    <p>Bordet plasseres i et vakuumkammer – et rom uten luft, og dermed ikke noe lufttrykk. Et lodd med masse \(10\,\mathrm{tonn}\) plassere på bordet. Bordet knekker da sammen.</p>
+                    <div class="subtask"><strong>b)</strong> Hvorfor knekker bordet nå sammen, mens det ikke knekker sammen av vanlig lufttrykk?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \[100\,000\,\mathrm{Pa}=100\,000\,\mathrm{N/m^2}=10\cdot10\,000\,\mathrm{N/m^2}\approx10\,000\,\mathrm{kg/m^2}\cdot9\text{,}81\,\mathrm{m/s^2}\]</p>
+                            <p><strong>b)</strong> Utenfor vakuumkammeret er det et like stort trykke fra alle kanter.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-15">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="EggKolbe.png" alt="Illustrasjon til oppgaveteksten." style="width: 52%;">
+                    </figure>
+                    <p>I et eksperiment brenner en papirbit i en kolbe. Et skrellet, hardkokt egg settes på toppen av kolben. Hva som skjer videre, er illustrert i de to siste bildene over.</p>
+                    <p>Forklar hvorfor egget havner inni kolben.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>mindre trykk i kolben enn på utsiden (du må forklare hvorfor…)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-16">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="kjøleskaptrykk.png" alt="Illustrasjon til oppgaveteksten." style="width: 24%;">
+                    </figure>
+                    <p>Når døra på kjøleskapet åpnes, blir lufta i kjøleskapet varmet opp, og lufttrykket i kjøleskapet blir like stort som lufttrykket utenfor.</p>
+                    <p>Når kjøleskapsdøra lukkes, avkjøles lufta i kjøleskapet raskt.</p>
+                    <p>Forklar hvorfor det da kan være vanskelig å åpne kjøleskapsdøra.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>mindre trykk i kjøleskapet enn på utsiden (du må forklare hvorfor…)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-17">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="suge.png" alt="Illustrasjon til oppgaveteksten." style="width: 24%;">
+                    </figure>
+                    <p>Per og Kari diskuterer fysikken bak det å suge opp brus gjennom et sugerør.</p>
+                    <p>Per: «Det virker en kraft fra munnen som drar brusen opp.»</p>
+                    <p>Kari: «Nei, det er lufttrykket på utsiden av munnen som dytter brusen opp.»</p>
+                    <p>Argumenter for hvem av dem som har rett.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Kari har rett (du må forklare hvorfor…)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section id="del-4">
+                <h2>Varmekapasitet og faseoverganger (og virkningsgrad)</h2>
+
+                <article class="exercise" id="oppgave-18">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et glass med cola fylles med isbiter. Massen av colaen og massen av isbitene er like stor.</p>
+                    <figure>
+                        <img src="ColaIsbiter.jpg" alt="Illustrasjon til oppgaveteksten." style="width: 17%;">
+                    </figure>
+                    <p>Varmekapasiteten til isbitene er \(2\text{,}1\,\mathrm{kJ/(kg\,K)}\), og varmekapasiteten til colaen er \(4\text{,}2\,\mathrm{kJ/(kg\,K)}\).</p>
+                    <p>I starten er temperaturen på colaen \(10\,{}^\circ\mathrm{C}\), og temperaturen på isen \(-10\,{}^\circ\mathrm{C}\).</p>
+                    <p>Se bort fra varmeutveksling med omgivelsene.</p>
+                    <p>Hva er temperaturen på colaen når isbitene begynner å smelte?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(5\,{}^\circ\mathrm C\) (HINT: Varmekapasitet er energien som kreves for å endre temperaturen)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-19">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>En klump med \(500\,\mathrm{g}\) jern med temperatur \(30\,{}^\circ\mathrm{C}\) legges i et glass med \(500\,\mathrm{g}\) vann. Temperaturen til vannet er \(10\,{}^\circ\mathrm{C}\) før jernklumpen legges oppi. Varmekapasiteten til vann er \(4\text{,}18\,\mathrm{kJ/(kg\,K)}\) og varmekapasiteten til jern er \(0\text{,}45\,\mathrm{kJ/(kg\,K)}\).</p>
+                    <figure>
+                        <img src="vannjern.png" alt="Illustrasjon til oppgaveteksten." style="width: 42%;">
+                    </figure>
+                    <p>Etter en stund får jernet og vannet samme temperatur.</p>
+                    <div class="subtask"><strong>a)</strong> Hva blir temperaturen til vannet og jernet? Se bort fra varmeutveksling med omgivelsene.</div>
+                    <div class="subtask"><strong>b)</strong> Hva ville svaret i a) vært hvis det hadde vært \(1\text{,}0\,\mathrm{kg}\) jern og \(500\,\mathrm{g}\) vann?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(12\,{}^\circ\mathrm C\) (\(11\text{,}94\,{}^\circ\mathrm C\)) &emsp; <strong>b)</strong> \(14\,{}^\circ\mathrm C\) (\(13\text{,}54\,{}^\circ\mathrm C\))</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-20">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="Basseng.jpg" alt="Illustrasjon til oppgaveteksten." style="width: 24%;">
+                    </figure>
+                    <p>Ina tapper vann med temperatur \(8\text{,}0\,{}^\circ\mathrm{C}\) i et basseng med volum \(1\text{,}5\,\mathrm{m^3}\) (\(1500\,\mathrm{kg}\)).</p>
+                    <p>Vannet varmes opp av sola med en effekt på \(800\,\mathrm{W}\).</p>
+                    <p>Spesifikk varmekapasitet for vann er \(4\text{,}2\,\mathrm{kJ/(kg\,K)}\).</p>
+                    <p>Hvor lang tid det tar før vannet har temperaturen \(15\,{}^\circ\mathrm{C}\)?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(15\) timer (\(55\,125\) sekunder)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-21">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="mikro.png" alt="Illustrasjon til oppgaveteksten." style="width: 42%;">
+                    </figure>
+                    <p>Herman skal lage seg en kopp med te.</p>
+                    <p>Han setter et glass med \(3\text{,}0\,\mathrm{dl}\) vann med temperatur \(10\,{}^\circ\mathrm{C}\) i mikrobølgeovnen i \(90\,\mathrm{sekunder}\) på \(1200\,\mathrm{W}\). Virkningsgraden er \(80\,\%\).</p>
+                    <p>Hvilken temperatur får vannet?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(79\,{}^\circ\mathrm C\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-22">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="innsjø.png" alt="Illustrasjon til oppgaveteksten." style="width: 42%;">
+                    </figure>
+                    <p>En innsjø er i ferd med å fryse til is på høsten.</p>
+                    <div class="subtask"><strong>a)</strong> Hvordan påvirker dette temperaturen til omgivelsene?</div>
+                    <p>På våren smelter isen.</p>
+                    <div class="subtask"><strong>b)</strong> Hvordan påvirker dette temperaturen til omgivelsene?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> faseovergang som gir varme til omgivelsene → omgivelsene får høyere \(T\)</p>
+                            <p><strong>b)</strong> faseovergang som tar varme fra omgivelsene → omgivelsene får lavere \(T\)</p>
+                            <p>Generelt: Frysing har en oppvarmende effekt og smelting en avkjølende effekt på omgivelsene.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-23">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Forklar at det har en avkjølende effekt å svette .</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>vann → damp: faseovergang som tar varme (fra huden)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-24">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="tørkestativ.png" alt="Illustrasjon til oppgaveteksten." style="width: 42%;">
+                    </figure>
+                    <p>Våte klær henges opp til tørk i et rom.</p>
+                    <p>Hvordan påvirker dette temperaturen i rommet?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>vann → damp: faseovergang som tar varme (fra rommet), altså lavere \(T\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-25">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Energi måles ofte i kWh (kilowatt timer).</p>
+                    <div class="subtask"><strong>a)</strong> Vis at \(1\,\mathrm{kWh}=3\,600\,000\,\mathrm J\).</div>
+                    <p>En varmeovn har en effekt på \(1000\,\mathrm{W}\). Strømprisen er \(0\text{,}50\,\mathrm{kr/kWh}\).</p>
+                    <div class="subtask"><strong>b)</strong> Hvor mye koster det å ha på varmeovnen i et år?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(k=1000\), \(\mathrm{W=J/s}\) og \(\mathrm h=60\cdot60\,\mathrm s\):</p>
+                            <p>\[1\,\mathrm{kWh}=1\cdot1000\,\mathrm{J/s}\cdot(60\cdot60)\,\mathrm s=3\,600\,000\,\mathrm J\]</p>
+                            <p><strong>b)</strong> \(4\,380\,\mathrm{kr}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-26">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>En klump med is har masse \(1\text{,}0\,\mathrm{kg}\) og temperatur \(-10\,{}^\circ\mathrm{C}\). Vi tilfører \(1000\,\mathrm{W}\), noe som får isklumpen til å bli varmere, før den smelter og vannet varmes opp til \(100\,{}^\circ\mathrm{C}\).</p>
+                    <p>Grafen illustrerer prosessen, med tid på \(x\)-aksen og temperatur på \(y\)-aksen.</p>
+                    <figure>
+                        <img src="graf.png" alt="Illustrasjon til oppgaveteksten." style="width: 67%;">
+                    </figure>
+                    <p>Skriv på riktige koordinater til alle punktene.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\((0\,\mathrm s\text{, }-10\,{}^\circ\mathrm C)\), \((21\,\mathrm s\text{, }0\,{}^\circ\mathrm C)\), \((355\,\mathrm s\text{, }0\,{}^\circ\mathrm C)\) og \((775\,\mathrm s\text{, }100\,{}^\circ\mathrm C)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-27">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure>
+                        <img src="ColaIsbiter.jpg" alt="Illustrasjon til oppgaveteksten." style="width: 17%;">
+                    </figure>
+                    <p>Et glass er fylt med \(250\,\mathrm{g}\) cola og \(50\,\mathrm{g}\) isbiter. Temperaturen til colaen er til å begynne med \(25\,{}^\circ\mathrm{C}\). Isbiten har temperaturen \(-10\,{}^\circ\mathrm{C}\) til å begynne med.</p>
+                    <p>Bruk at spesifikk varmekapasitet for cola og vann er \(4\text{,}18\,\mathrm{kJ/(kg\,K)}\), spesifikk varmekapasitet for is er \(2\text{,}05\,\mathrm{kJ/(kg\,K)}\) og at smeltevarmen til is er 334 kJ/kg.</p>
+                    <div class="subtask"><strong>a)</strong> Hva er temperaturen til colaen etter at isbitene har smeltet hvis ikke det skjer noe varmeutveksling med omgivelsene.</div>
+                    <p>Det skjer selvfølgelig en varmeutveksling med omgivelsene. Når isbitene har smeltet er temperaturen til colaen og vannet \(15\,{}^\circ\mathrm{C}\).</p>
+                    <div class="subtask"><strong>b)</strong> Hvor mye varme har cola-vann-systemet fått fra omgivelsene?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(6\text{,}7\,{}^\circ\mathrm C\) (\(24\,{}^\circ\mathrm C\) når isen er \(0\,{}^\circ\mathrm C\) og \(8\text{,}0\,{}^\circ\mathrm C\) når isen har smeltet til vann med \(0\,{}^\circ\mathrm C\))</p>
+                            <p><strong>b)</strong> \(10\,\mathrm{kJ}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>

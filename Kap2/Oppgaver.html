@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Bevegelse</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+                  <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+            <strong>Innhold</strong>
+            <a href="#del-1">Definisjon av fart og akselerasjon</a>
+            <a href="#del-2">Bevegelsesligningene</a>
+            <a href="#del-3">Ikke-konstant akselerasjon</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Bevegelse</h1>
+
+            <section id="del-1">
+                <h2>Definisjon av fart og akselerasjon</h2>
+
+               <article class="exercise" id="oppgave-2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure><img src="pella.png" alt="Figur til oppgave 2" style="width: 42%;"></figure>
+                    <p>Per Egil sparker en ball mot et mål. Startfarten til ballen er 20 m/s og avstanden til målet er 20 m.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor lang tid bruker ballen hvis den holder en konstant fart hele veien?</div>
+                    <p>På grunn av friksjon og luftmotstand bruker ballen 1,5 s fram til målet. Farten til ballen er da 10 m/s når den kommer fram til målet.</p>
+                    <div class="subtask"><strong>b)</strong> Bestem gjennomsnittsfarten til ballen.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem gjennomsnittsakselerasjonen til ballen.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 1,0 s &emsp; <strong>b)</strong> 13 m/s &emsp; <strong>c)</strong> 6,7 m/s<sup>2</sup></p>
+                        </div>
+                    </details>
+                </article>
+
+                               <article class="exercise" id="oppgave-17">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="KariDyttBev.png" alt="" style="width: 52%;"></figure>
+                    <p>Per og Kari står i ro på et glatt underlag, før Kari dytter Per med en horisontal kraft i 0,10 s slik at han får en fart 2,0 m/s mot venstre.</p>
+                    <p>Hvor stor akselerasjon har Per når han blir dyttet?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>20 m/s<sup>2</sup></p>
+                        </div>
+                    </details>
+                </article>
+
+                                              <article class="exercise" id="handball">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="handball.png" alt="" style="width: 37%;"></figure>
+                    <p>En håndball kastes ned i bakken. Like før bakken er farten 10 m/s (nedover). Like etter bakken er farten 8,0 m/s (oppover).
+                        Ballen er i kontakt med bakken i 0,20 s.
+                    </p>
+                    <p>Bestem gjennomsnittsakselerasjonen til ballen.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>90 m/s<sup>2</sup> (oppover)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="3000m.png" alt="Figur til oppgave 8" style="width: 52%;"></figure>
+                    <p>Grafen viser sammenhengen mellom strekning og tid når Vilde løper 3000 meter.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem gjennomsnittsfarten hennes.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem den maksimale farten hennes.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 0,20 km/min. = 3,3 m/s &emsp; <strong>b)</strong> 0,25 km/min. = 4,2 m/s</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="fallskjerm.png" alt="Figur til oppgave 9" style="width: 52%;"></figure>
+                    <p>Grafen viser sammenhengen mellom fart og tid for en fallskjermhopper, før han løser ut fallskjermen.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem gjennomsnittsakselerasjonen mellom 0,0 og 2,0 sekunder.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem gjennomsnittsakselerasjonen mellom 10 og 14 sekunder.</div>
+                    <div class="subtask"><strong>c)</strong> Hvor lang strekning tilbakelegger fallskjermhopperen de første 10 sekundene?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 10 m/s<sup>2</sup> &emsp; <strong>b)</strong> 2,5 m/s<sup>2</sup> &emsp; <strong>c)</strong> ca. 400 m (arealet under grafen)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="fallskjerm2.png" alt="Figur til oppgave 10" style="width: 65%;"></figure>
+                    <p>Grafen viser sammenhengen mellom akselerasjon og tid for en fallskjermhopper.</p>
+                    <p>Hvor stor fart har fallskjermhopperen etter 10 s?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>ca. 70 m/s (arealet under grafen)</p>
+                        </div>
+                    </details>
+                </article>
+
+                </section>
+
+
+
+
+
+
+
+                <section id="del-2">
+<h2>Bevegelsesligningene</h2>
+<p>Bruk \(g \approx 10 \text{ m/s}^2\) i oppgaver hvor det står "Uten hjelpemidler".</p>
+
+                <article class="exercise" id="oppgave-1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En ball slippes fra ro, fra en høy bygning. Se bort fra luftmotstand.</p>
+                    <figure><img src="ballslipp.png" alt="Ball slippes fra høy bygning" style="width: 24%;"></figure>
+                    <div class="subtask"><strong>a)</strong> Bestem farten til ballen etter</div>
+                    <p style="margin-left: 2em;">i. 1,0 s &emsp; ii. 2,0 s &emsp; iii. 3,0 s</p>
+                    <div class="subtask"><strong>b)</strong> Bestem strekningen ballen har tilbakelagt etter</div>
+                    <p style="margin-left: 2em;">i. 1,0 s &emsp; ii. 2,0 s &emsp; iii. 3,0 s</p>
+                    <p>En ny ball kastes nedover med startfart 5,0 m/s.</p>
+                    <div class="subtask"><strong>c)</strong> Hvor stor fart har ballen, og hvor langt har ballen falt, etter 2,0 s?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 10 m/s, 20 m/s, 30 m/s &emsp; <strong>b)</strong> 5,0 m, 20 m, 45 m &emsp; <strong>c)</strong> 25 m/s, 30 m</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="Fall.png" alt="Figur til oppgave 3" style="width: 52%;"></figure>
+                    <p>En person faller ned 5,0 meter.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor lang tid tar fallet?</div>
+                    <div class="subtask"><strong>b)</strong> Hvor stor fart får personen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 1,0 s &emsp; <strong>b)</strong> 10 m/s</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="snøoppkast2.png" alt="Figur til oppgave 4" style="width: 24%;"></figure>
+                    <p>En snøball kastes vertikalt opp i lufta med startfart 10 m/s, fra en høyde 1,0 m over bakken.</p>
+                    <p>Se bort fra luftmotstand.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor lang tid tar det før snøballen er på sitt høyeste? Hvor høyt er den da?</div>
+                    <div class="subtask"><strong>b)</strong> Ved hvilket tidspunkt er snøballen 1,0 m over bakken når den er på vei ned?</div>
+                    <p>Hvor stor er da farten?</p>
+                    <div class="subtask"><strong>c)</strong> Med hvor stor fart treffer snøballen bakken?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 1,0 s,    6,0 m &emsp; <strong>b)</strong> 2,0 s,    10 m/s &emsp; <strong>c)</strong> √120 m/s ≈ 11 m/s</p>
+                        </div>
+                    </details>
+                </article>
+
+                                <article class="exercise" id="oppgave-19">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure><img src="astro2.png" alt="Figur til oppgave 19" style="width: 42%;"></figure>
+                    <p>En astronaut kaster en stein vertikalt oppover på månen. Steinen har farten 10,0 m/s og er 1,50 m over overflaten når den forlater hånda til astronauten.</p>
+                    <p>Tyngdeakselerasjonen på månen er 1,62 m/s<sup>2</sup>.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem hvor høyt over bakken steinen er på sitt høyeste.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem hvor lang tid det tar før steinen treffer bakken.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem hvor stor fart steinen har når den treffer bakken.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 32,4 m &emsp; <strong>b)</strong> 12,5 s &emsp; <strong>c)</strong> 10,2 m/s</p>
+                        </div>
+                    </details>
+                </article>
+
+                 <article class="exercise" id="oppgave-15">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="racer2.png" alt="Figur til oppgave 15" style="width: 65%;"></figure>
+                    <p>En racerbil akselererer fra ro med en konstant akselerasjon 7,5 m/s<sup>2</sup> i 10 s.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor stor fart får den?</div>
+                    <div class="subtask"><strong>b)</strong> Hvor lang strekning tilbakelegger den på denne tiden?</div>
+                    <p>Etter 10 s begynner bilen å bremse. Absoluttverdien av akselerasjonen er også da 7,5 m/s<sup>2</sup>.</p>
+                    <div class="subtask"><strong>c)</strong> Hvor lang strekning tilbakelegger bilen i oppbremsingsfasen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 75 m/s &emsp; <strong>b)</strong> 375 m &emsp; <strong>c)</strong> 375 m</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                                <article class="exercise" id="oppgave-16">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure><img src="bremselengde.png" alt=" " style="width: 67%;"></figure>
+                    <p>Bildet viser en plakat en kjøreskole bruker for å vise sammenhengen mellom bremselengde og fart for en bil.</p>
+                    <div class="subtask"><strong>a)</strong> Ta utgangspunkt i bevegelseslikningene for å forklare utregningene.</div>
+                    <p>En bil som kjører i 70 km/h klarer så vidt å ikke kollidere med en sau.</p>
+                    <figure><img src="sau.png" alt="Bil som nesten kolliderer med en sau" style="width: 24%;"></figure>
+                    <div class="subtask"><strong>b)</strong> Med hvor stor fart ville bilen truffet sauen hvis den hadde kjørt i 80 km/h?</div>
+                    <p>(HINT: Dette kan løses med bare teorien fra teorimester.no, eller det kan løses med formlene fra Fysikk 1-faget)</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(v^2-v_0^2=2as\rightarrow s=\frac{v^2}{2a}=\frac{v\cdot v}{2a}\) (med a = 100 000 km/h<sup>2</sup> = 7,7 m/s<sup>2</sup>) &emsp; <strong>b)</strong> 39 km/h</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Når akselerasjonen er konstant, er strekning gitt ved \(s=v_0t+\frac12at^2\).</p>
+                    <div class="subtask"><strong>a)</strong> Forklar hvordan vi kan utlede formelen \(v=v_0 + at \) fra formelen i oppgaveteksten.</div>
+                    <div class="subtask"><strong>b)</strong> Bruk formelen i oppgaveteksten og formelen i a) til å utlede \(v^2-v_0^2 = 2as\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> \(v(t) = s’(t)\) &emsp; <strong>b)</strong> \(v=v_0+at\rightarrow t=\frac{v-v_0}{a}\rightarrow s=v_0t+\frac12at^2=\frac{v^2-v_0^2}{2a}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                
+
+                
+
+                <article class="exercise" id="oppgave-6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et romvesen står på planeten sin og kaster en stein vertikalt opp i lufta. </p>
+                    <p>Tyngdeakselerasjonen på planeten er ikke 9,81 m/s<sup>2</sup>, slik den er på jorda.</p>
+                    <figure><img src="romvesen.png" alt="Figur til oppgave 6" style="width: 37%;"></figure>
+                    <p>Etter \(t\) sekunder er høyden til steinen \(h(t)=2+4t-6t^2\). Se bort fra luftmotstand.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor stor er tyngdeakselerasjonen på planeten?</div>
+                    <div class="subtask"><strong>b)</strong> Når treffer steinen bakken?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 12 m/s<sup>2</sup> &emsp; <strong>b)</strong> 1,0 s</p>
+                        </div>
+                    </details>
+                </article>
+
+                                <article class="exercise" id="oppgave-18">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="puck.png" alt=" " style="width: 42%;"></figure>
+                    <p>En ishockeypuck har en fart 1,0 m/s mot høyre. <br>
+                        På grunn av friksjonen mellom pucken og underlaget stopper den etter 10 m.</p>
+                    <p>Bestem akselerasjonen til pucken.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>0,050 m/s<sup>2</sup></p>
+                        </div>
+                    </details>
+                </article>
+
+                                <article class="exercise" id="oppgave-20">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En mann kaster en ball vertikalt opp i lufta. Han akselererer hånda 10 cm oppover med akselerasjonen 20 m/s<sup>2</sup> før ballen forlater hånda. Se bort fra luftmotstand.</p>
+                    <p>Hvor høyt opp i lufta, målt fra der ballen forlot hånda, kommer ballen?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>20 cm</p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+                <article class="exercise" id="oppgave-22">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <figure><img src="klippe2.png" alt="illustrerer oppgaver" style="width: 52%;"></figure>
+                    <p>Ellen og Ivar hopper fra hver sin klippe og ned i vannet. Ellen hopper fra 3,0 meter og har en startfart vertikalt oppover. Ivar hopper fra 5,0 meter og har tilnærmet ingen startfart.</p>
+                    <p>Hvor stor må startfarten til Ellen være hvis de skal treffe vannet samtidig?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>2,0 m/s</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Lars slipper en stein fra en 10 meter høy bygning. Samtidig kaster Herman en stein vertikalt oppover. Steinen til Herman er 2,0 meter over bakken når den forlater hånden.</p>
+                    <p>Steinene treffer bakken samtidig.</p>
+                    <figure><img src="balloppned.png" alt="Figur til oppgave 7" style="width: 37%;"></figure>
+                    <p>Bestem utgangsfarten på steinen Herman kaster. Se bort fra luftmotstand.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>5,6 m/s (Hint: Bruk først Lars sin stein for å bestemme hvor lang tid det tar...)</p>
+                        </div>
+                    </details>
+                </article>
+
+                </section>
+
+
+
+
+
+
+
+
+
+
+                <section id="del-3">
+                    <h2>Ikke-konstant akselerasjon</h2>
+
+<article class="exercise" id="oppgave-1Ball">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En ball slippes fra ro, fra en høy bygning. </p>
+                    <figure><img src="ballslipp.png" alt="Ball slippes fra høy bygning" style="width: 24%;"></figure>
+<p>Akselerasjonen til ballen er \(a = 10 - k \cdot v^2\), hvor \(k\) er en konstant. Etter lang tid får ballen farten 20 m/s.</p>
+
+                    <div class="subtask"><strong>a)</strong> Hva er akselerasjonen like etter at ballen er sluppet?</div>
+                    <div class="subtask"><strong>b)</strong> Bestem \(k\). Ha med enheter.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem akselerasjonen til ballen når farten er 10 m/s.</div>
+                    <div class="subtask"><strong>d)</strong> Bestem akselerasjonen til ballen når farten er 5,0 m/s.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 10 m/s\(^{2}\) &emsp; <strong>b)</strong> 0,025 m\(^{-1}\) &emsp; <strong>c)</strong> 7,5 m/s\(^2\) &emsp; <strong>d)</strong> 9,38 m/s\(^2\) \(\approx\) 9 m/s\(^2\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+                <article class="exercise" id="oppgave-11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Grafene viser farten og akselerasjonen til en fallskjermhopper (før fallskjermen løses ut).</p>
+                    <figure><img src="fallskjerm.png" alt=" " style="width: 52%;"></figure>
+                    <figure><img src="fallskjerm2.png" alt=" " style="width: 52%;"></figure>
+                    <p>Akselerasjonen er gitt ved \(a = 10 - k \cdot v^2\).</p>
+                    <div class="subtask"><strong>a)</strong> Hva er farten og hva er akselerasjonen etter 10 s?</div>
+                    <div class="subtask"><strong>b)</strong> Bruk svaret fra a) for å bestemme verdien til \(k\). Ha med riktig enhet.</div>
+                    <div class="subtask"><strong>c)</strong> Hva er den maksimale farten fallskjermhopperen kan få?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 75 m/s og 4,0 m/s<sup>2</sup> &emsp; <strong>b)</strong> 0,00107 m<sup>–1</sup> &emsp; <strong>c)</strong> 97 m/s (ca. 350 km/h)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="kast.png" alt="Figur til oppgave 12" style="width: 52%;"></figure>
+                    <p>En ball kastes vertikalt opp i lufta. Grafen viser høyde som funksjon av tid.</p>
+                    <div class="subtask"><strong>a)</strong> Bruk grafen for å bestemme utgangsfarten til ballen.</div>
+                    <div class="subtask"><strong>b)</strong> Vurder om vi kan se bort fra luftmotstanden som virker på ballen.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 10 m/s &emsp; <strong>b)</strong> grafen er litt usymmetrisk → litt luftmotstand</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="grafLuft.png" alt="Figur til oppgave 13" style="width: 65%;"></figure>
+                    <p>En stein og ball blir samtidig kastet vertikalt opp i lufta. Grafene viser sammenhengen mellom tid og fart for ballen og steinen.</p>
+                    <div class="subtask"><strong>a)</strong> Når er ballen og når er steinen i sitt høyeste punkt i banen?</div>
+                    <div class="subtask"><strong>b)</strong> Omtrent hvor høyt over utgangspunktet kommer ballen? Og hvor høyt kommer steinen?</div>
+                    <div class="subtask"><strong>c)</strong> Når er ballen, og når er steinen, i samme høyde som den ble kastet fra?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> ball: 0,40 s   stein: 0,50 s &emsp; <strong>b)</strong> ball: 1,0 m   stein: 1,3 m &emsp; <strong>c)</strong> ball: ca. 0,85 s    stein: 1,0 s</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure><img src="løp.png" alt=" " style="width: 65%;"></figure>
+                    <p>Programkoden nedenfor lager en graf som viser strekningen Usain Bolt tilbakela som funksjon av tid på en 100 meter.</p>
+                    <pre><code>from pylab import *
+
+t = [0, 2.89, 4.64, 6.31, 7.92, 9.58] # tid i sekunder
+s = [0, 20, 40, 60, 80, 100] # strekning i meter
+
+xlabel(&#x27;Tid (s)&#x27;); ylabel(&#x27;Strekning (m)&#x27;)
+plot(t, s, &#x27;r.&#x27;)</code></pre>
+                    <p>Ta utgangspunkt dataene som er i gitt i programkoden for å bestemme</p>
+                    <div class="subtask"><strong>a)</strong> gjennomsnittsfarten</div>
+                    <div class="subtask"><strong>b)</strong> toppfarten</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 10,4 m/s &emsp; <strong>b)</strong> 12,4 m/s</p>
+                        </div>
+                    </details>
+                </article>
+
+            
+
+
+
+                <article class="exercise" id="oppgave-23">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">På PC (programmering)</span>
+                    </header>
+
+                    <figure><img src="ski.png" alt="Figur til oppgave 23" style="width: 52%;"></figure>
+                    <p>En skiløper glir nedover en laaaang bakke. Akselerasjonen hennes er \(a = 3\text{,}0 - 0\text{,}030 \cdot v^2\).</p>
+                    <div class="subtask"><strong>a)</strong> Hvor stor fart har hun i bunnen av bakken?</div>
+                    <p>Etter bakken glir hun ut på en flate. Akselerasjonen hennes er da \(a = – 0\text{,}030 \cdot v^2\).</p>
+                    <div class="subtask"><strong>b)</strong> Hvor lang tid tar det før farten hennes er halvert?</div>
+                    <p>(På en prøve uten PC: Hvordan kan vi bruke programmering for å bestemme når farten hennes er halvert?)</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 10 m/s &emsp; <strong>b)</strong> 3,3 s (standardkode med startfart 10 m/s, og \(a = -0\text{,}030 \cdot v^2\))</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-24">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">På PC (programmering)</span>
+                    </header>
+
+                    <p>En muffinsform slippes fra en høyde 1,50 m over bakken. Luftmotstanden som virker på den gjør at akselerasjonen er \(a = -9\text{,}81 - k \cdot v\), hvor \(v\) er farten og \(k\) er en konstant. 
+                        Vi har valgt positiv retning oppover.</p>
+                    <p>Muffinsformen bruker 1,30 sekunder fra den slippes til den treffer gulvet.</p>
+                    <div class="subtask"><strong>a)</strong> Bruk programmering og prøving-og-feiling for å bestemme \(k\).</div>
+                    <div class="subtask"><strong>b)</strong> Hva er den maksimale farten muffinsformen kan få hvis den slippes fra en stor høyde?</div>
+                    <div class="subtask"><strong>c)</strong> Hvor lang tid bruker muffinsformen til gulvet hvis den slippes fra en høyde 2,00 m over bakken?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p><strong>a)</strong> 7,65 s\(^{-1}\) (standardkode) &emsp; <strong>b)</strong> \(-9\text{,}81 - 7\text{,}65v^2 = 0 \Rightarrow\) 1,28 m/s  &emsp; <strong>c)</strong> 1,69 s</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-25">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">På PC (programmering)</span>
+                    </header>
+
+                    <figure><img src="steinMuffins.png" alt=" " style="width: 52%;"></figure>
+                    <p>En muffinsform og en stein slippes samtidig 1,75 m over gulvet. Grafen viser posisjonene deres som funksjon av tid. Programmet nedenfor lager grafen til steinen.</p>
+                    <pre><code>from pylab import *
+
+h, v, t = 1.75, 0, 0 # Startverdier
+x, y = [ ], [ ] # Lister for å lage graf
+dt = 0.03333 # Tidsintervall i beregningene
+while h &gt; 0:
+    a = -9.81
+    v = v + a*dt
+    h = h + v*dt
+    t = t + dt
+    x.append( t ) # Legger t-verdien i x-lista
+    y.append( h ) # Legger h-verdien i y-lista
+
+grid(); minorticks_on(); grid(which=&#x27;minor&#x27;, alpha=0.3) # Fancy rutenett
+xlabel(&#x27;Tid (s)&#x27;); ylabel(&#x27;Høyde (m)&#x27;)
+plot(x, y, &#x27;ro&#x27;)
+show()</code></pre>
+                    <p>Gjør endringer på linje 7 i programmet slik at programmet lager grafen til muffinsformen.</p>
+                    <p>(NB: Du må bruke en modell for luftmotstand, og du kan bruke prøve-og-feile-metoden)</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>F.eks. endre linje 7 til a = –9.81 – 2.9*v</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-26">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">På PC (programmering)</span>
+                    </header>
+
+                    <figure><img src="regn.jpeg" alt="Figur til oppgave 26" style="width: 42%;"></figure>
+                    <p>Regndråper faller fra en sky 300 m over bakken. Like før de treffer bakken har de en fart 5,0 m/s.</p>
+                    <p>Lag en modell for akselerasjonen til regndråpene, og bruk programmering for å bestemme hvor lang tid de bruker fra skyen, ned til bakken.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>k = 9,81/5,0 = 1,96 s\(^{-1}\), som gir a = –9.81 – 1.96*v, som gir ca. 60 sekunder</p>
+                        </div>
+                    </details>
+                </article>
+
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>
