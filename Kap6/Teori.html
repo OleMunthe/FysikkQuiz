@@ -69,46 +69,44 @@
 <img src="Skala.png" style="width: 67%;">
 
 <p>
-Sammenhengen mellom temperatur og den gjennomsnittlige kinetiske energien til gasspartikler kan skrives som
+Sammenhengen mellom temperatur \(T\) og den gjennomsnittlige kinetiske energien \(E_k\) til to-atomige gasser, 
+for eksempel gasser med \(\text{N}_2\), \(\text{H}_2\) og \(\text{O}_2\), er gitt ved
 </p>
-
 \[
-E_k = \frac{3}{2}kT
+E_k = \frac{3}{2}kT + kT
 \]
 <p>
 hvor \(k = 1\text{,}38 \cdot 10^{-23}\,\text{J/K}\) er Boltzmanns konstant og temperaturen \(T\) måles i kelvin.
 </p>
 
+<div class="note">
+<strong>Merk:</strong> Det første leddet i formelen over kommer av farten til partiklene, mens det andre leddet kommer av rotasjonsenergi.
+Når vi skal bestemme farten til gasspartikler bruker vi derfor
+\[
+ \frac{1}{2}mv^2 = \frac{3}{2} kT
+\]
+Én-atomige gasser, f.eks. \(\text{He}\) og \(\text{Ar}\), har ikke rotasjonsenergi, slik at \(E_k = \frac{3}{2}kT\).
+</div>
+
 <div class="example">
 <h3>Eksempel</h3>
 
-<p>Hovedbestanddelen i luft er nitrogengass, som har en masse \(4\text{,}65 \cdot 10^{-26} \text{ kg}\).</p>
+<p>Hovedbestanddelen i luft er nitrogen \(\text{N}_2\), som har en masse \(4\text{,}65 \cdot 10^{-26} \text{ kg}\).</p>
 
 <p>Hvor stor fart har nitrogengassmolekylene når temperaturen er \(20^\circ\text{C}\)? </p>
 
 <div class="solution">
   \[
-E_k = \frac{3}{2}kT = \frac{1}{2}mv^2  
-\]
- \[
- v = \sqrt{\frac{3 kT}{m}} = \sqrt{\frac{3\cdot 1\text{,}38 \cdot 10^{-23} \cdot (20 + 273)}{4\text{,}65 \cdot 10^{-26}}} = 511 \text{ m/s}
+\begin{align}
+  \frac{1}{2}mv^2  &= \frac{3}{2}kT \\
+ v &= \sqrt{\frac{3 kT}{m}} = \sqrt{\frac{3\cdot 1\text{,}38 \cdot 10^{-23} \cdot (20 + 273)}{4\text{,}65 \cdot 10^{-26}}} = 511 \text{ m/s}
+ \end{align}
 \]
 </div>
 </div>
 
 
-<p>To-atomige gasser, for eksempel \(N_2\), \(H_2\) og \(O_2\), har i tillegg til translasjonsenergi også rotasjonsenergi, slik at den totale gjennomsnittlige energien blir</p>
-\[
-E = \frac{3}{2}kT + kT = \frac{5}{2}kT
-\]
 
-<div class="note">
-<strong>Merk:</strong> Translasjonsenergi er den kinetiske energien et molekyl har fordi det beveger seg gjennom rommet fra ett sted til et annet. Denne energien er gitt ved
-\[
- E_k = \frac{1}{2}mv^2 = \frac{3}{2} kT
-\]
-Rotasjonsenergi er energi et molekyl har fordi det roterer.
-</div>
 </section>
 
 
@@ -150,51 +148,10 @@ En gass som er sperret inne i en beholder med et stempel får tilført varme \(2
 </div>
 
 
-
-<div class="example">
-<h3>Eksempel</h3>
-
-<p>
-Gassen i eksempelet over er \(2\text{,}0\) mol med \(\text{N}_2\)-gass.
-</p>
-
-<p>Hvor mye øker temperaturen?</p>
-
-<div class="solution">
-
-<p>
-For en to-atomig gass er energien til hvert molekyl \(
-E = \frac{3}{2}kT + kT = \frac{5}{2}k T
-\).
-</p>
-
-<p>
-Antall molekyler i gassen er \(
-n = 2{,}0 \text{ mol} = 2{,}0 \cdot 6{,}02 \cdot 10^{23} \text{ stk.}
-\)
-</p>
-
-<p>
-Endringen av den indre energien gir temperaturøkningen:
-</p>
-\[
-\Delta U = N \cdot \frac{5}{2} k \Delta T  \;\;\rightarrow\;\;
-\Delta T = \frac{2\Delta U}{5Nk} = \frac{2\cdot 1{,}50 \cdot 10^3}{5\cdot (2{,}0 \cdot 6{,}02 \cdot 10^{23}) \cdot 1{,}38\cdot 10^{-23}}\approx 36 \text{ K}
-\]
-<p>
-Temperaturen øker altså med omtrent \(36\text{ K}\) (som er det samme som at den øker med \(36^\circ\text{C}\)).
-</p>
-</div>
-</div>
-
 <div class="note">
-<strong>Merk:</strong> I eksempelet over bruker vi begrepet "mol", som betyr \(6{,}02 \cdot 10^{23} \text{ stk.}\)<br><br>
-
-"mol" brukes mye i termofysikk (og kjemi) for å slippe å skrive tierpotenser. Det er f.eks. plass til ca. 15 mol vann i et glass 
-(og det er enklere å skrive dette enn å skrive at det er plass til \(9{,}03 \cdot 10^{24} \) vannmolekyler.)<br><br>
-
-Tallet \(6{,}02 \cdot 10^{23}\) kommer fra at vi har definert at 1 mol med karbon-12 skal ha massen 12 gram. 
-Dette er praktisk, særlig i kjemi, når vi gjør beregninger med tallene vi finner i periodesystemet.
+<strong>Merk:</strong> Eksempelet over er en forenkling av hva som skjer i bensin- og dieselbiler. 
+<img src="motor.png" style="width: 42%;">
+Luft og drivstoff (blått) kommer inn i et kammer. Blandingen antennes (oransje) og presser stempelet ned, slik at motoren driver hjulene rundt.
 </div>
 
 </section>
